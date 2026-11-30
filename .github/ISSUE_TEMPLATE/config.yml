@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Contributing Benchmark Data Guide
+    url: https://github.com/nagisanzenin/nonhuman/blob/main/CONTRIBUTING.md
+    about: Step-by-step protocol, CSV/JSONL schemas, and local validator instructions.
+  - name: Community Benchmarks Leaderboard
+    url: https://github.com/nagisanzenin/nonhuman/blob/main/results/community/README.md
+    about: See published community runs and the high-priority unclaimed Model × Harness matrix.

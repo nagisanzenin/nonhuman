@@ -1,23 +1,23 @@
 """Recompute the README's real-repository table from the published files. Standard library only.
 
-usage: python3 scripts/verify.py [--cache-read 0.05] [--output-weight 5.0] [--tasks] [--runs CSV] [--grades JSONL]
+usage: python3 scripts/verify.py [--cache-write 1.25] [--cache-read 0.05] [--output-weight 5.0] [--tasks] [--runs CSV] [--grades JSONL]
 
 Reads results/real/billed_runs.csv (token counts per run) and results/real/grades_heldout.jsonl (official-evaluator
 grades). Cost is recomputed from the token columns, never read from the CSV's own `cost` column:
-    cost = in + 1.25*cw + CACHE_READ*cr + OUTPUT_WEIGHT*out   (units of one fresh input token; `out` includes thinking)
+    cost = in + CACHE_WRITE*cw + CACHE_READ*cr + OUTPUT_WEIGHT*out   (units of one fresh input token; `out` includes thinking)
 Claude Opus 5.5 and Gemini 4 Neon ($3 / $0.15 / $15 per 1M) both give CACHE_READ = 0.05, OUTPUT_WEIGHT = 5.0.
 Pass --cache-read 0.1 for the older 10% weight used before 2026-11-25.
-A task counts only if its gold patch resolved (the control) and every arm has one graded run.
+A task counts only if its gold patch resolved (the control) and every present arm (`baseline`, `nonhuman`, and `ponytail` if present) has one graded run.
 The interval is a percentile bootstrap over tasks (10,000 resamples, seed 0) of the ratio of summed costs.
 Exits 1 if a pre-registered criterion (results/real/PREREG.md) fails.
 """
 import argparse, csv, json, os, random, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ARMS = ["baseline", "ponytail", "nonhuman"]
 ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
 ap.add_argument("--runs", default=os.path.join(ROOT, "results", "real", "billed_runs.csv"))
 ap.add_argument("--grades", default=os.path.join(ROOT, "results", "real", "grades_heldout.jsonl"))
+ap.add_argument("--cache-write", type=float, default=1.25)
 ap.add_argument("--cache-read", type=float, default=0.05)
 ap.add_argument("--output-weight", type=float, default=5.0)
 ap.add_argument("--tasks", action="store_true", help="also print one row per task")
@@ -30,8 +30,9 @@ for line in open(a.grades):
         G[(g["task"], g["arm"])] = g
 B = {}
 for r in csv.DictReader(open(a.runs)):
-    r["cost"] = float(r["in"]) + 1.25 * float(r["cw"]) + a.cache_read * float(r["cr"]) + a.output_weight * float(r["out"])
+    r["cost"] = float(r["in"]) + a.cache_write * float(r["cw"]) + a.cache_read * float(r["cr"]) + a.output_weight * float(r["out"])
     B.setdefault((r["task"], r["arm"]), []).append(r)
+ARMS = ["baseline", "ponytail", "nonhuman"] if any(arm == "ponytail" for _, arm in B) else ["baseline", "nonhuman"]
 tasks = [t for t in sorted({t for t, _ in G})
          if G.get((t, "gold"), {}).get("resolved") and all((t, x) in G and len(B.get((t, x), [])) == 1 for x in ARMS)]
 if not tasks:
@@ -45,7 +46,12 @@ for x in ARMS:
     ci[x] = (boots[250], boots[9749])
     res[x] = sum(bool(G[(t, x)]["resolved"]) for t in tasks)
 
-w_note = f"cache read weight {a.cache_read}" + (f", output weight {a.output_weight}" if a.output_weight != 5.0 else "")
+w_parts = [f"cache read weight {a.cache_read}"]
+if a.cache_write != 1.25:
+    w_parts.append(f"cache write weight {a.cache_write}")
+if a.output_weight != 5.0:
+    w_parts.append(f"output weight {a.output_weight}")
+w_note = ", ".join(w_parts)
 print(f"{len(tasks)} tasks ({tasks[0]}..{tasks[-1]}), n=1 per arm, {w_note}\n")
 print("| arm | cost vs no skill (95% CI over tasks) | calls per run | resolved | cheaper than no skill on |")
 print("|---|---|---|---|---|")
@@ -55,7 +61,7 @@ for x in ARMS:
     c = "1.000×" if x == "baseline" else f"{ratio(x, tasks):.3f}× ({ci[x][0]:.3f}–{ci[x][1]:.3f})"
     print(f"| {x} | {c} | {calls:.1f} | {res[x]}/{len(tasks)} | {'-' if x == 'baseline' else f'{below}/{len(tasks)}'} |")
 if a.tasks:
-    print("\n| task | " + " | ".join(f"{x} cost (k) · calls · resolved" for x in ARMS) + " | nonhuman / no skill |\n|---|" + "---|" * 4)
+    print("\n| task | " + " | ".join(f"{x} cost (k) · calls · resolved" for x in ARMS) + " | nonhuman / no skill |\n|---|" + "---|" * (len(ARMS) + 1))
     for t in tasks:
         cells = [f"{cost[(t, x)] / 1e3:.0f} · {B[(t, x)][0]['calls']} · {'yes' if G[(t, x)]['resolved'] else 'no'}" for x in ARMS]
         print(f"| {t} | " + " | ".join(cells) + f" | {cost[(t, 'nonhuman')] / cost[(t, 'baseline')]:.3f} |")

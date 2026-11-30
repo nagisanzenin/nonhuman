@@ -15,7 +15,7 @@
 [![Pre-registered](https://img.shields.io/badge/Protocol-Pre--registered-27272A?style=flat-square&labelColor=111114)](results/real/PREREG.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-27272A?style=flat-square&labelColor=111114)](LICENSE)
 
-[Install](#install) · [Philosophy](#philosophy) · [Rules](#rules) · [Math](#math) · [Benchmarks](#benchmarks) · [Limits](#limits) · [Brand](docs/BRAND.md)
+[Install](#install) · [Philosophy](#philosophy) · [Rules](#rules) · [Math](#math) · [Benchmarks](#benchmarks) · [Contribute](#3-community-benchmarks-prs-welcome) · [Limits](#limits) · [Brand](docs/BRAND.md)
 
 </div>
 
@@ -156,6 +156,17 @@ Four services (`py`, `ts`, `rs`, `c`, 23 tasks total) with hidden functional and
 
 > [!NOTE]
 > **Fixture disclaimers:** Controlled fixtures are synthetic multi-task single-prompt tests meant to stress-test security retention, not a substitute for real repositories. Opus 5.5 fixture ratios use the pre-2026-11-25 10% cache-read weight and all Opus v1.2 runs started with a cold prompt cache (`≈+20k` units/run, a harness artifact). Gemini 4 Neon XHigh fixtures use official `$3 / $0.15 / $15` list prices (`12/12` runs cheaper: `py 0.84×`, `ts 0.80×`, `rs 0.74×`, `c 0.70×`) and ran `no skill` vs `nonhuman v1.2` only (Ponytail was evaluated on the primary 16-task SWE-Bench Pro benchmark instead). Raw data: [`results/fixture_v12/`](results/fixture_v12/) · [`results/fixture_gemini_neon/`](results/fixture_gemini_neon/README.md).
+
+---
+
+### 3. Community benchmarks *(PRs welcome)*
+
+We are an indie dev team — so far we have only been able to fund full held-out runs on **Claude Opus 5.5** *(Claude Code)* and **Gemini 4 Neon XHigh** *(Antigravity CLI)*, plus an earlier DeepSeek V4.1 Flash check. Want to test `nonhuman` on **Claude Sonnet, GPT-5 / Codex, Qwen, DeepSeek, Cursor, Windsurf, Cline, or OpenCode**? **Negative and mixed results are just as welcome as wins.**
+
+- **Leaderboard & unclaimed combos:** [`results/community/README.md`](results/community/README.md)
+- **How to submit a PR (Track A SWE-Bench Pro or Track B ~$5–$15 Fixtures):** [`CONTRIBUTING.md`](CONTRIBUTING.md)
+- **Claim a Model × Harness before spending API credits:** [Open a Claim Issue](https://github.com/nagisanzenin/nonhuman/issues/new?template=claim_benchmark.yml)
+- **Automated CI verification:** Every PR is checked by `python3 scripts/validate_submission.py --all --markdown` (recomputes cost from raw tokens, checks gold controls, and generates a 95% bootstrap CI table).
 
 ---
 

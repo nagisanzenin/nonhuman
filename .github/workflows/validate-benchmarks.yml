@@ -1,0 +1,41 @@
+name: Validate Benchmarks
+
+on:
+  pull_request:
+    paths:
+      - "results/**"
+      - "scripts/verify.py"
+      - "scripts/validate_submission.py"
+      - ".github/workflows/validate-benchmarks.yml"
+  push:
+    branches: [main]
+    paths:
+      - "results/**"
+      - "scripts/verify.py"
+      - "scripts/validate_submission.py"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify maintainer SWE-Bench Pro datasets (Opus 5.5 + Gemini 4 Neon)
+        run: |
+          python3 scripts/verify.py
+          python3 scripts/verify.py \
+            --runs results/real_gemini_neon/billed_runs.csv \
+            --grades results/real_gemini_neon/grades_neon.jsonl
+
+      - name: Validate community benchmark submissions
+        run: |
+          python3 scripts/validate_submission.py --all --markdown | tee -a "$GITHUB_STEP_SUMMARY"

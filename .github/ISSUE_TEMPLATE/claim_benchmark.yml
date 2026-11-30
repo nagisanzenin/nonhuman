@@ -1,0 +1,62 @@
+name: Claim a Benchmark Run
+description: Reserve a Model × Harness pair before spending API credits so contributors don't duplicate runs.
+title: "[Benchmark] <Model> on <Harness>"
+labels: ["benchmark"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping expand `nonhuman` beyond our indie-funded Opus 5.5 and Gemini 4 Neon runs!
+        Check [`results/community/README.md`](../blob/main/results/community/README.md) and open issues first to avoid duplicating someone else's run.
+  - type: input
+    id: model
+    attributes:
+      label: Model & Provider
+      description: Exact model identifier and reasoning/thinking setting.
+      placeholder: "e.g. gpt-5.2-codex (medium reasoning) — OpenAI"
+    validations:
+      required: true
+  - type: input
+    id: harness
+    attributes:
+      label: Coding Harness & Version
+      placeholder: "e.g. Codex CLI v0.12.0 / Cursor / OpenCode / Cline"
+    validations:
+      required: true
+  - type: dropdown
+    id: track
+    attributes:
+      label: Benchmark Track
+      options:
+        - "Track A: SWE-Bench Pro held-out (h01–h16, 16 tasks)"
+        - "Track B: Controlled Security Fixtures (py, ts, rs, c × 3)"
+        - "Both Track A and Track B"
+    validations:
+      required: true
+  - type: dropdown
+    id: arms
+    attributes:
+      label: Arms Planned
+      options:
+        - "baseline vs nonhuman (recommended — lowest cost)"
+        - "baseline vs ponytail vs nonhuman"
+    validations:
+      required: true
+  - type: input
+    id: eta
+    attributes:
+      label: Estimated PR Timeline
+      placeholder: "e.g. Within 1 week"
+    validations:
+      required: false
+  - type: checkboxes
+    id: protocol
+    attributes:
+      label: Protocol Commitment
+      options:
+        - label: I will publish honest results even if nonhuman is neutral or regresses on this model.
+          required: true
+        - label: For Track A, I will run with `--network none`, purge post-base git refs (`refs == 0`), and verify gold controls.
+          required: false
+        - label: I will validate the PR locally with `python3 scripts/validate_submission.py`.
+          required: true
