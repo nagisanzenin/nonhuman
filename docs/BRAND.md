@@ -19,8 +19,7 @@ The **`nonhuman` Phantom** is a low-poly faceted stealth-graphite cowl silhouett
 
 | Asset | Path | Usage |
 |---|---|---|
-| Dark Hero Banner (`1280×714`) | `assets/banner-dark-v2.jpg` | GitHub README (Dark Mode) — *"The Next Agents"* nocturnal monolith fog; X / OG preview |
-| Light Hero Banner (`1280×714`) | `assets/banner-light-v2.jpg` | GitHub README (Light Mode) via `<picture>` — pale alabaster mist twin |
+| Hero Banner (`1280×714`) | `assets/banner-dark-v2.jpg` | Universal GitHub README hero banner (Dark & Light) — *"The Next Agents"* nocturnal monolith fog; X / OG preview |
 | Square Avatar (`512×512`) | `assets/avatar.png` | GitHub org/repo icon, X profile, plugin marketplace |
 | Vector Mascot (Dark) | `assets/mascot-dark.svg` | Dark docs headers, stickers, dark UI badges |
 | Vector Mascot (Light) | `assets/mascot-light.svg` | Light docs headers, print, light UI badges |
@@ -77,7 +76,7 @@ All README charts are rendered programmatically from `results/` via `python3 scr
 
 | Do | Don't |
 |---|---|
-| Pair every README graphic with `<picture>` Dark + Light sources | Ship dark-only banners that appear as heavy black boxes in Light Mode |
+| Pair every SVG data chart with `<picture>` Dark + Light sources | Render dark-text SVG charts on dark mode or white-text charts on light mode |
 | Keep Volt (`#C8FF2E`) under ~10% of viewport area as a sharp signal | Flood backgrounds or prose with neon green |
 | Preserve the faceted stealth-graphite geometry & obtuse ridge crown | Recolor the hooded mascot pure white or exaggerate a tall pointed peak |
 | Let pre-registered benchmark numbers lead every headline | Add AI hype buzzwords, glowing brains, or sparkle emojis |
