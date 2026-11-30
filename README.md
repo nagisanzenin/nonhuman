@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg">
-  <img alt="nonhuman — Agent-first coding mode" src="assets/banner-light.jpg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v2.jpg">
+  <img alt="nonhuman — Agent-first coding mode" src="assets/banner-light-v2.jpg" width="100%">
 </picture>
 
 <br>
