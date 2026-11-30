@@ -4,7 +4,7 @@ usage: python3 scripts/charts.py -> assets/*.svg
 Reads:
   - results/real/             (Claude Opus 5.5, Claude Code, pre-registered)
   - results/real_gemini_neon/ (Gemini 4 Neon XHigh, Antigravity CLI, generalisation)
-Palette: validated categorical slots (blue, orange, aqua, yellow), light and dark steps.
+Palette: nonhuman brand system (Ink / Bone / Volt Dark / Moss Light / high-contrast Orange comparator).
 """
 import csv, json, math, os, statistics as st
 
@@ -14,15 +14,22 @@ os.makedirs(OUT, exist_ok=True)
 
 THEME = {
     "light": dict(
-        t1="#0b0b0b", t2="#52514e", t3="#7a7973", grid="#e4e3df", gap="#ffffff",
-        s=["#2a78d6", "#eb6834", "#1baf7a", "#eda100"], tile="#f6f6f4", border="#e4e3df",
+        t1="#09090b", t2="#3f3f46", t3="#71717a", grid="#e4e4e7", gap="#ffffff",
+        brand="#4d7c0f", comp="#ea580c",
+        model_opus="#2563eb", model_neon="#4d7c0f",
+        s=["#2563eb", "#ea580c", "#059669", "#d97706"],
+        tile="#faf9f5", border="#e4e4e7",
     ),
     "dark": dict(
-        t1="#f0efec", t2="#c3c2b7", t3="#9a9990", grid="#30302d", gap="#0d1117",
-        s=["#3987e5", "#d95926", "#199e70", "#c98500"], tile="#161b22", border="#2a2d33",
+        t1="#faf9f5", t2="#d4d4d8", t3="#8e8e98", grid="#242429", gap="#0d1117",
+        brand="#c8ff2e", comp="#f97316",
+        model_opus="#60a5fa", model_neon="#c8ff2e",
+        s=["#60a5fa", "#f97316", "#34d399", "#fbbf24"],
+        tile="#111114", border="#27272a",
     ),
 }
 FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
+MONO = "ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace"
 ARMS = ["baseline", "ponytail", "nonhuman"]
 NAME = {"baseline": "No skill", "ponytail": "Ponytail", "nonhuman": "nonhuman"}
 TASKS = [f"h{i:02d}" for i in range(1, 17)]
@@ -81,7 +88,7 @@ OPUS = load_dataset("real", "grades_heldout.jsonl", has_cw=True)
 NEON = load_dataset("real_gemini_neon", "grades_neon.jsonl", has_cw=False)
 
 
-def bar(x0, y, w, h, color, r=4):
+def bar(x0, y, w, h, color, r=3):
     """Horizontal bar, square at x0, rounded at right end."""
     if w <= 0:
         return ""
@@ -94,9 +101,19 @@ def bar(x0, y, w, h, color, r=4):
     )
 
 
-def text(x, y, s, fill, size=13, weight=400, anchor="start", halo=None, halo_w=3):
+def text(x, y, s, fill, size=13, weight=400, anchor="start", halo=None, halo_w=3, mono=False):
     h = f' stroke="{halo}" stroke-width="{halo_w}" paint-order="stroke" stroke-linejoin="round"' if halo else ""
-    return f'<text x="{x:.1f}" y="{y:.1f}" fill="{fill}" font-size="{size}" font-weight="{weight}" text-anchor="{anchor}"{h}>{s}</text>'
+    ff = f' font-family="{MONO}"' if mono else ""
+    return f'<text x="{x:.1f}" y="{y:.1f}" fill="{fill}" font-size="{size}" font-weight="{weight}" text-anchor="{anchor}"{ff}{h}>{s}</text>'
+
+
+def optic_dots(cx, cy, color):
+    """Tri-optic brand motif (3 circular dots in an inverted triangle)."""
+    return (
+        f'<circle cx="{cx:.1f}" cy="{cy-2.4:.1f}" r="1.8" fill="{color}"/>'
+        f'<circle cx="{cx-2.6:.1f}" cy="{cy+2.0:.1f}" r="1.8" fill="{color}"/>'
+        f'<circle cx="{cx+2.6:.1f}" cy="{cy+2.0:.1f}" r="1.8" fill="{color}"/>'
+    )
 
 
 def svg(w, h, body, title):
@@ -108,23 +125,24 @@ def svg(w, h, body, title):
 
 def hero(T):
     cards = [
-        ("Claude Opus 5.5", "Claude Code · pre-registered", OPUS, T["s"][0], "0.76–0.88"),
-        ("Gemini 4 Neon XHigh", "Antigravity CLI · generalisation", NEON, T["s"][2], "0.72–0.81"),
+        ("Claude Opus 5.5", "Claude Code · pre-registered", OPUS, T["model_opus"], "0.76–0.88"),
+        ("Gemini 4 Neon XHigh", "Antigravity CLI · generalisation", NEON, T["model_neon"], "0.72–0.81"),
     ]
-    w, h, gap = 840, 150, 16
+    w, h, gap = 840, 156, 16
     cw = (w - gap) / 2
     b = ""
     for i, (title, sub, D, accent, ci) in enumerate(cards):
         x = i * (cw + gap)
-        b += f'<rect x="{x+0.5:.1f}" y="0.5" width="{cw-1:.1f}" height="{h-1}" rx="11" fill="{T["tile"]}" stroke="{T["border"]}" stroke-width="1"/>'
-        b += f'<rect x="{x+18:.1f}" y="18" width="4" height="16" rx="2" fill="{accent}"/>'
-        b += text(x + 29, 31, title, T["t1"], 13.5, 650)
+        b += f'<rect x="{x+0.5:.1f}" y="0.5" width="{cw-1:.1f}" height="{h-1}" rx="10" fill="{T["tile"]}" stroke="{T["border"]}" stroke-width="1"/>'
+        b += f'<rect x="{x+18:.1f}" y="0.5" width="44" height="2.5" rx="1" fill="{accent}"/>'
+        b += optic_dots(x + 22, 26.5, T["brand"])
+        b += text(x + 33, 31, title, T["t1"], 13.5, 650)
         b += text(x + cw - 18, 30, sub, T["t3"], 11, 400, "end")
         pct = f"−{(1 - D['rel']['nonhuman']) * 100:.0f}%"
-        b += text(x + 18, 76, pct, T["t1"], 34, 700)
-        b += text(x + 138, 61, "billed cost vs no skill", T["t2"], 13, 500)
-        b += text(x + 138, 77, f"{D['rel']['nonhuman']:.2f}× (95% CI {ci}) · Ponytail {D['rel']['ponytail']:.2f}×", T["t3"], 11.5)
-        b += f'<line x1="{x+18:.1f}" y1="95" x2="{x+cw-18:.1f}" y2="95" stroke="{T["grid"]}" stroke-width="1"/>'
+        b += text(x + 18, 79, pct, T["brand"], 36, 750, mono=True)
+        b += text(x + 144, 62, "billed cost vs no skill", T["t2"], 13, 500)
+        b += text(x + 144, 79, f"{D['rel']['nonhuman']:.2f}× (95% CI {ci}) · Ponytail {D['rel']['ponytail']:.2f}×", T["t3"], 11.5)
+        b += f'<line x1="{x+18:.1f}" y1="98" x2="{x+cw-18:.1f}" y2="98" stroke="{T["grid"]}" stroke-width="1"/>'
         cols = [
             (f"{D['resolved']['nonhuman']}/{len(D['valid'])}", "tasks resolved"),
             (f"{D['calls']['baseline']:.1f} → {D['calls']['nonhuman']:.1f}", "calls / run"),
@@ -132,17 +150,17 @@ def hero(T):
         ]
         xs = [x + 18, x + 148, x + 288]
         for cx, (val, lab) in zip(xs, cols):
-            b += text(cx, 118, val, T["t1"], 14, 650)
-            b += text(cx, 134, lab, T["t3"], 11)
+            b += text(cx, 122, val, T["t1"], 14, 650, mono=True)
+            b += text(cx, 138, lab, T["t3"], 11)
     return svg(w, h, b, "nonhuman headline results on Claude Opus 5.5 and Gemini 4 Neon XHigh")
 
 
 def anatomy(T):
     keys = [("prefix", "Prefix re-read"), ("growth", "Context growth"), ("output", "Visible output"), ("thinking", "Thinking")]
-    w, left, right, bh, band = 840, 96, 204, 20, 32
+    w, left, right, bh, band = 840, 96, 208, 20, 32
     bar_w = w - left - right
-    h = 338
-    b = text(0, 18, "Where the bill goes (per run, normalised to each model's No skill = 100%)", T["t1"], 15, 600)
+    h = 342
+    b = text(0, 18, "Where the bill goes (per run, normalised to each model's No skill = 100%)", T["t1"], 15, 650)
     b += text(0, 37, "exact 4-term accounting on 16 held-out SWE-Bench Pro tasks · fewer calls shrink context growth and thinking", T["t3"], 12)
     lx = 0
     for i, (_, lab) in enumerate(keys):
@@ -151,8 +169,8 @@ def anatomy(T):
         lx += 15 + len(lab) * 7.4 + 26
 
     panels = [
-        (88, "Claude Opus 5.5", "Claude Code · 1 / 1.25 cw / 0.05 cr / 5 out", OPUS, T["s"][0]),
-        (218, "Gemini 4 Neon XHigh", "Antigravity CLI · $3 / $0.15 / $15 per 1M (1 / 0.05 cr / 5 out)", NEON, T["s"][2]),
+        (88, "Claude Opus 5.5", "Claude Code · 1 / 1.25 cw / 0.05 cr / 5 out", OPUS, T["model_opus"]),
+        (220, "Gemini 4 Neon XHigh", "Antigravity CLI · $3 / $0.15 / $15 per 1M (1 / 0.05 cr / 5 out)", NEON, T["model_neon"]),
     ]
     for y0, title, sub, D, accent in panels:
         b += f'<rect x="0" y="{y0-10}" width="4" height="13" rx="2" fill="{accent}"/>'
@@ -164,14 +182,18 @@ def anatomy(T):
             y = y0 + 14 + r * band
             x = left
             is_nh = a == "nonhuman"
-            b += text(left - 12, y + 14.5, NAME[a], T["t1"] if is_nh else T["t2"], 12.5, 600 if is_nh else 400, "end")
+            b += text(left - 12, y + 14.5, NAME[a], T["brand"] if is_nh else T["t2"], 12.5, 700 if is_nh else 400, "end")
             for i, (k, _) in enumerate(keys):
                 ww = D["anat"][a][k] * sx
                 last = i == len(keys) - 1
-                b += bar(x, y, max(0.0, ww - (0 if last else 1.5)), bh, T["s"][i], 4 if last else 0)
+                b += bar(x, y, max(0.0, ww - (0 if last else 1.5)), bh, T["s"][i], 3.5 if last else 0)
                 x += ww
             delta = f" (−{(1 - D['rel'][a])*100:.0f}%)" if a != "baseline" else ""
-            b += text(x + 10, y + 14.5, f"{totals[a]/1e3:,.0f}k · {D['calls'][a]:.1f} calls{delta}", T["t1"] if is_nh else T["t2"], 11.5, 600 if is_nh else 400)
+            b += text(
+                x + 10, y + 14.5,
+                f"{totals[a]/1e3:,.0f}k · {D['calls'][a]:.1f} calls{delta}",
+                T["brand"] if is_nh else T["t2"], 11.5, 650 if is_nh else 400, mono=is_nh
+            )
     return svg(w, h, b, "Billed cost decomposition per run on Claude Opus 5.5 and Gemini 4 Neon XHigh")
 
 
@@ -189,7 +211,6 @@ def by_task(T):
     p1_x0, p2_x0, pw = 48, 468, 312
     sx = pw / xmax
 
-    # Pre-compute row Y positions with repo group headers
     y_cursor = top
     layout = []
     for gname, gtasks in REPO_GROUPS:
@@ -202,29 +223,28 @@ def by_task(T):
     bottom = y_cursor - 6
     h = bottom + 28
 
-    b = text(0, 18, "Billed cost per held-out task relative to no skill", T["t1"], 15, 600)
+    b = text(0, 18, "Billed cost per held-out task relative to no skill", T["t1"], 15, 650)
     b += text(0, 36, "16 SWE-Bench Pro Python tasks (h01–h16) · 16/16 resolved per arm on both models", T["t3"], 12)
-    # Legend top-right
     lx = w - 186
-    for i, (a, c) in enumerate([("nonhuman", T["s"][0]), ("ponytail", T["s"][1])]):
+    for i, (a, c) in enumerate([("nonhuman", T["brand"]), ("ponytail", T["comp"])]):
         b += f'<rect x="{lx + i*96}" y="9" width="10" height="10" rx="2" fill="{c}"/>'
-        b += text(lx + 15 + i * 96, 18, NAME[a], T["t2"], 12)
+        b += text(lx + 15 + i * 96, 18, NAME[a], T["t1"] if a == "nonhuman" else T["t2"], 12, 600 if a == "nonhuman" else 400)
 
     panels = [
-        (p1_x0, "Claude Opus 5.5", f"nh {OPUS['rel']['nonhuman']:.2f}× · pt {OPUS['rel']['ponytail']:.2f}×", OPUS, T["s"][0]),
-        (p2_x0, "Gemini 4 Neon XHigh", f"nh {NEON['rel']['nonhuman']:.2f}× · pt {NEON['rel']['ponytail']:.2f}×", NEON, T["s"][2]),
+        (p1_x0, "Claude Opus 5.5", f"nh {OPUS['rel']['nonhuman']:.2f}× · pt {OPUS['rel']['ponytail']:.2f}×", OPUS, T["model_opus"]),
+        (p2_x0, "Gemini 4 Neon XHigh", f"nh {NEON['rel']['nonhuman']:.2f}× · pt {NEON['rel']['ponytail']:.2f}×", NEON, T["model_neon"]),
     ]
     for px0, ptitle, psub, D, accent in panels:
         b += f'<rect x="{px0}" y="50" width="4" height="13" rx="2" fill="{accent}"/>'
         b += text(px0 + 10, 61, ptitle, T["t1"], 12.5, 650)
-        b += text(px0 + pw, 61, psub, T["t3"], 11, 400, "end")
+        b += text(px0 + pw, 61, psub, T["t3"], 11, 400, "end", mono=True)
         ticks = [0, 0.5, 1.0, 1.4] if xmax <= 1.45 else [0, 0.5, 1.0, 1.5]
         for tick in ticks:
             if tick > xmax + 1e-6:
                 continue
             gx = px0 + tick * sx
             b += f'<line x1="{gx:.1f}" y1="{top-4}" x2="{gx:.1f}" y2="{bottom}" stroke="{T["grid"]}" stroke-width="1"/>'
-            b += text(gx, bottom + 15, f"{tick:.2g}×" if tick else "0", T["t3"], 10.5, anchor="middle")
+            b += text(gx, bottom + 15, f"{tick:.2g}×" if tick else "0", T["t3"], 10.5, anchor="middle", mono=True)
         x1 = px0 + 1.0 * sx
         b += f'<line x1="{x1:.1f}" y1="{top-6}" x2="{x1:.1f}" y2="{bottom+2}" stroke="{T["t3"]}" stroke-width="1.4" stroke-dasharray="3,2"/>'
 
@@ -232,17 +252,17 @@ def by_task(T):
         if kind == "group":
             b += f'<line x1="{p1_x0}" y1="{y+19}" x2="{p1_x0+pw}" y2="{y+19}" stroke="{T["grid"]}" stroke-width="0.7"/>'
             b += f'<line x1="{p2_x0}" y1="{y+19}" x2="{p2_x0+pw}" y2="{y+19}" stroke="{T["grid"]}" stroke-width="0.7"/>'
-            b += text(2, y + 14, item, T["t3"], 11, 600, halo=T["gap"], halo_w=3)
+            b += text(2, y + 14, item, T["t3"], 11, 600, halo=T["gap"], halo_w=3, mono=True)
         else:
             t = item
-            b += text(p1_x0 - 10, y + bh + bgap / 2 + 3.5, t, T["t2"], 11, 500, "end")
+            b += text(p1_x0 - 10, y + bh + bgap / 2 + 3.5, t, T["t2"], 11, 500, "end", mono=True)
             for px0, _, _, D, _ in panels:
                 v = D["per_task"][t]["nonhuman"]
                 vp = D["per_task"][t]["ponytail"]
-                b += bar(px0, y, v * sx, bh, T["s"][0], 2.5)
-                b += text(px0 + v * sx + 5, y + bh - 0.5, f"{v:.2f}×", T["t1"], 10, 600, halo=T["gap"], halo_w=2.5)
-                b += bar(px0, y + bh + bgap, vp * sx, bh, T["s"][1], 2.5)
-                b += text(px0 + vp * sx + 5, y + 2 * bh + bgap - 0.5, f"{vp:.2f}×", T["t3"], 9.5, 400, halo=T["gap"], halo_w=2.5)
+                b += bar(px0, y, v * sx, bh, T["brand"], 2.5)
+                b += text(px0 + v * sx + 5, y + bh - 0.5, f"{v:.2f}×", T["t1"], 10, 650, halo=T["gap"], halo_w=2.5, mono=True)
+                b += bar(px0, y + bh + bgap, vp * sx, bh, T["comp"], 2.5)
+                b += text(px0 + vp * sx + 5, y + 2 * bh + bgap - 0.5, f"{vp:.2f}×", T["t2"], 9.5, 500, halo=T["gap"], halo_w=2.5, mono=True)
     return svg(w, h, b, "Billed cost per held-out task on Claude Opus 5.5 and Gemini 4 Neon XHigh")
 
 
