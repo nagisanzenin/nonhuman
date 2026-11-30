@@ -19,8 +19,8 @@ The **`nonhuman` Phantom** is a low-poly faceted stealth-graphite cowl silhouett
 
 | Asset | Path | Usage |
 |---|---|---|
-| Dark Hero Banner (`1280×714`) | `assets/banner-dark.jpg` | GitHub README (Dark Mode), X / OpenGraph preview |
-| Light Hero Banner (`1280×714`) | `assets/banner-light.jpg` | GitHub README (Light Mode) via `<picture>` |
+| Dark Hero Banner (`1280×714`) | `assets/banner-dark.jpg` | GitHub README (Dark Mode) — *"The Next Agents"* nocturnal monolith fog; X / OG preview |
+| Light Hero Banner (`1280×714`) | `assets/banner-light.jpg` | GitHub README (Light Mode) via `<picture>` — pale alabaster mist twin |
 | Square Avatar (`512×512`) | `assets/avatar.png` | GitHub org/repo icon, X profile, plugin marketplace |
 | Vector Mascot (Dark) | `assets/mascot-dark.svg` | Dark docs headers, stickers, dark UI badges |
 | Vector Mascot (Light) | `assets/mascot-light.svg` | Light docs headers, print, light UI badges |
