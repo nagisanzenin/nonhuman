@@ -21,18 +21,18 @@ Across five models, nonhuman reduced token costs by **18–42%** on 16 Python ta
 
 Each dot is one task. Dots below the dashed line cost less with nonhuman. The percentage compares totals across all 16 tasks.
 
-## The largest relative cost drop in 80 matched pairs
+<a id="the-largest-relative-cost-drop-in-80-matched-pairs"></a>
 
-We chose Open Library h09 because it had the largest observed saving. For the same author-matching task, GPT-6.3 Astra High passed **8/8 grading tests** both times. Estimated API cost fell **73.6%** on this task and **42%** across all 16 Astra tasks.
+## Open Library h09 · Both runs passed 8/8 grading tests
+
+Estimated API cost fell **73.6%**, the largest percentage drop in 80 matched pairs. Across all 16 GPT-6.3 Astra High tasks, it fell **42%**.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/h09-still-dark.svg">
   <img src="assets/h09-replay-dark.svg" alt="Open Library h09. A file lookup returned 320 lines with head and 2 with grep. Baseline used 37 calls ($1.75 estimated), nonhuman used 16 ($0.46). Both passed 8 evaluator tests." width="100%">
 </picture>
 
-Each bar tracks model calls completed in that run. At call 16, nonhuman is done and the baseline has 21 calls left. The replay condenses the logs and uses illustrative timing.
-
-Both runs hit two network errors in the full suite. Only the baseline reran it offline with the two affected modules excluded.
+Both runs hit network errors. Only the baseline reran the suite offline, skipping two modules.
 
 [Run details](results/real_gpt_astra/RESULT.md) · [Token log](results/real_gpt_astra/billed_calls.csv) · [Grades](results/real_gpt_astra/grades_astra.jsonl)
 
