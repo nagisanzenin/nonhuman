@@ -11,15 +11,15 @@ import charts
 ROOT = Path(__file__).resolve().parents[1]
 RESULTS = ROOT / 'results/real_gpt_astra'
 ARMS = ('baseline', 'nonhuman')
-DURATION = 21
+DURATION = 22
 # Condensed from the local h09 cli.jsonl and rollout.jsonl. The first field
 # is a model-call ordinal, shared by both terminals. Verbs are editorial.
 # Shell snippets omit paths and flags, and diff lines abbreviate type hints.
 # The first batch used "cat .../mock_infobase.py | head -320" vs
 # grep -nE 'ILIKE|ilike|class MockSite|def things|import re' on the same file.
 TIMES = {1:0, 2:3.55, 5:4.6, 9:5.4, 10:5.9, 12:8.0, 13:9.1, 14:9.8,
-         15:10.9, 16:12.1, 20:12.85, 21:13.45, 30:14.45, 31:15.2,
-         36:15.95, 37:16.85}
+         15:10.9, 16:12.1, 20:13.85, 21:14.45, 30:15.45, 31:16.2,
+         36:16.95, 37:17.85}
 COMMON = [
     (2, .0, 'Read', 'load_book.py'),
     (2, .46, 'code', '134  def find_author(name):'),
@@ -34,9 +34,7 @@ ACTIONS = {
         (1, .08, 'Read', 'mock_infobase.py'),
         (1, .52, 'cmd', 'cat … | head -320'),
         (1, 1.13, 'code', '  4  import datetime'),
-        (1, 1.64, 'code', '  …'),
         (1, 1.8, 'code', ' 21  class MockSite:'),
-        (1, 1.96, 'code', '  …'),
         (1, 2.1, 'code', '167  def things(self, query):'),
         (1, 2.46, 'result', '320 lines returned'),
         *COMMON,
@@ -126,157 +124,227 @@ def load():
 
 
 def draw(theme, runs, saving, still=False):
+    """Two terminal streams with one shared editorial playhead."""
     p = charts.THEME[theme]
-    ink, muted, signal = (p[k] for k in ('t1', 'muted', 'brand'))
-    blue, red, success = (('#91C5FF', '#FFA28E', '#6CE4AC') if theme=='dark'
-                          else ('#1559A0', '#B73020', '#086C46'))
+    dark = theme == 'dark'
+    ink, muted, lime = (p[k] for k in ('t1', 'muted', 'brand'))
+    base, chrome, divider, secondary, cool, error, ok, cursor = (
+        ('#0d0f12', '#15181c', '#2c3036', '#c6ccd4', '#9cc7fb', '#ff9d93', '#83deb8', '#dadde2')
+        if dark else
+        ('#ffffff', '#f6f7f8', '#d9dde1', '#3a424e', '#225c9b', '#b23d39', '#167451', '#35475b')
+    )
     body, css = [], []
     add = body.append
 
-    def text(x, y, label, size=23, color=ink, bold=500, align='start', mono=True):
-        font = charts.MONO if mono else charts.FONT
+    def text(x, y, label, size=22, color=ink, weight=400, align='start', mono=True):
+        font = 'SFMono-Regular, Menlo, Consolas, monospace' if mono else charts.FONT
+        spacing = -.023 * size
         add(f'<text x="{x}" y="{y}" fill="{color}" font-family="{font}" font-size="{size}" '
-            f'font-weight="{bold}" text-anchor="{align}" letter-spacing="{-size*.03:.2f}" '
+            f'font-weight="{weight}" text-anchor="{align}" letter-spacing="{spacing:.2f}" '
             f'xml:space="preserve">{escape(str(label))}</text>')
 
     def anim(name, prop, frames, ease='ease-in-out'):
         if still:
             return
+        assert all(0 <= t <= DURATION for t, _ in frames), name
+        assert all(a[0] <= b[0] for a, b in zip(frames,frames[1:])), name
         keys = ''.join(f'{t/DURATION*100:.4f}%{{{prop}:{val}}}' for t,val in frames)
         css.append(f'@keyframes {name}{{{keys}}}.{name}{{animation:{name} {DURATION}s {ease} infinite both}}')
 
-    def wrap(name, visible=False):
+    def wrap(name, visible=True):
         add(f'<g class="{name}" opacity="{int(visible)}">')
 
-    def end():
+    def close():
         add('</g>')
 
     def reveal(name, t, until=DURATION):
-        anim(name, 'opacity', [(0,0),(t,0),(t+.17,1),(until-.32,1),(until,0)])
+        anim(name, 'opacity', [(0,0),(t,0),(t+.17,1),(until-.25,1),(until,0)])
 
-    def rule(x1, x2, y):
-        add(f'<path d="M{x1} {y}H{x2}" stroke="{p["border"]}" stroke-width="2"/>')
+    def path(d, color, width=2):
+        add(f'<path d="{d}" stroke="{color}" stroke-linejoin="round" stroke-linecap="round" '
+            f'stroke-width="{width}" fill="none"/>')
 
-    def row(kind, label, y, color, index, t):
-        if kind in ('Read','Search','Edit','Run'):
-            add(f'<circle cx="29" cy="{y-8}" r="6" fill="{color}"/>')
-            text(48, y, kind, 24, color, 700)
-            text(61+len(kind)*14, y, label, 23, ink)
-        elif kind in ('cmd','add','del'):
-            c = {'cmd':blue,'add':success,'del':red}[kind]
-            if kind!='cmd':
-                add(f'<rect x="16" y="{y-25}" width="474" height="32" fill="{c}" opacity=".09" rx="4"/>')
-            text(24,y,{'cmd':'$','add':'+','del':'−'}[kind],23,c,650)
-            if kind=='cmd' and not still:
-                limit=min(.38,len(label)*.021)
-                width=round(len(label)*13.25,1)
-                anim('type'+index,'transform',[(0,'translateX(0px)'),(t,'translateX(0px)'),
-                     (t+limit,f'translateX({width}px)'),(DURATION,f'translateX({width}px)')],f'steps({len(label)},end)')
-                add(f'<clipPath id="clip{index}"><rect class="type{index}" x="-405" y="{y-26}" width="454" height="34"/></clipPath>')
-                anim('blink'+index,'opacity',[(0,0),(t,1),(t+limit+.08,1),(t+limit+.17,0),(DURATION,0)])
-                wrap('blink'+index)
-                add(f'<rect class="type{index}" x="50" y="{y-19}" width="10" height="22" fill="{blue}"/>')
-                end()
+    def dot(x, y, r, color):
+        add(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{color}"/>')
+
+    def row(kind, label, y, index, t, main):
+        symbols = {
+            'Read': 'M3 1H14L20 7V22H3ZM14 1V7H20M7 12H16M7 16H14',
+            'Search': 'M17 10A7.5 7.5 0 1 1 2 10A7.5 7.5 0 1 1 17 10M15 16L21 22',
+            'Edit': 'M2 21L4 15L17 2Q18 1 19 2L21 4Q22 5 21 6L8 19ZM14 5L18 9',
+            'Run': 'M5 2L21 12L5 22Z',
+        }
+        if kind in symbols:
+            add(f'<g transform="translate(32 {y-20}) scale(.88)">')
+            path(symbols[kind], main, 2)
+            close()
+            text(68, y, kind, 23, main, 600, mono=False)
+            text(68+dict(Read=66, Edit=51, Search=82, Run=55)[kind], y, label, 21, secondary)
+        elif kind == 'cmd':
+            text(33,y,'$',22,cool,500)
+            if not still:
+                n = len(label)
+                duration = min(.37,n*.018)
+                width = round(n*12.85,1)
+                anim('type'+index, 'transform', [(0,'translateX(0px)'), (t,'translateX(0px)'),
+                     (t+duration,f'translateX({width}px)'),(DURATION,f'translateX({width}px)')],f'steps({n},end)')
+                add(f'<clipPath id="clip{index}"><rect class="type{index}" x="-412" y="{y-24}" width="480" height="33"/></clipPath>')
+                anim('cursor'+index,'opacity',[(0,0),(t,0),(t+.03,1),(t+duration+.07,1),(t+duration+.16,0),(DURATION,0)])
+                wrap('cursor'+index,False)
+                add(f'<rect class="type{index}" x="69" y="{y-18}" width="9" height="22" fill="{cursor}"/>')
+                close()
                 add(f'<g clip-path="url(#clip{index})">')
-                text(49, y, label, 23, ink)
-                end()
+            text(68, y, label, 22)
+            if not still:
+                close()
+        elif kind in ('add','del'):
+            color = ok if kind=='add' else error
+            add(f'<rect x="20" y="{y-27}" width="520" height="38" rx="5" fill="{color}" opacity=".085"/>')
+            text(33,y,'+' if kind=='add' else '−',23,color)
+            text(68,y,label,22,color)
+        elif kind == 'code':
+            if label[:3].strip().isdigit():
+                text(92,y,label[:3].strip(),19,muted,400,'end')
+                text(112,y,label[5:],21,secondary)
             else:
-                text(49,y,label,23,c if kind!='cmd' else ink)
-        elif kind=='code':
-            text(48,y,label,22,p['t2'] if 'class ' in label or 'def ' in label else muted)
-        elif kind in ('grade','done'):
-            text(22,y,'✓',26,color,700,mono=False)
-            text(51,y,label,24,color,700)
+                text(68,y,label,21,secondary)
+        elif kind == 'done':
+            path(f'M34 {y-16}l8 8 -8 8m12 0h7',muted,2)
+            text(68,y,label,22,secondary)
+        elif kind == 'grade':
+            path(f'M34 {y-8}l5 5 12 -13',main,2.5)
+            text(68,y,label,23,main,550,mono=False)
         else:
-            c={'ok':success,'warn':red,'result':color}[kind]
-            add(f'<path d="M29 {y-17}v10h10" fill="none" stroke="{muted}" stroke-width="2"/>')
-            text(51,y,label,23,c,600)
+            color = {'ok':ok, 'warn':error, 'result':main}[kind]
+            path(f'M38 {y-16}v5q0 5 5 5h7',muted,1.7)
+            text(68,y,label,22,color,500)
 
-    add(f'<rect width="1080" height="608" rx="17" fill="{p["canvas"]}"/>')
-    text(23,52,'›',38,signal,700)
-    text(58,51,'Fix author matching in Open Library',31,ink,650,mono=False)
-    text(1055,48,'h09',24,muted,500,'end')
-    for col, arm in enumerate(ARMS):
-        c = signal if col else ink
-        totals, cost = runs[arm]
+    # The two progress bars share an ordinal clock. Each denominator is
+    # the observed number of calls in that run. Space skipped commands
+    # evenly between retained actions, with a reading pause at call 16.
+    clock = dict(TIMES)
+    clock[17] = 13.32
+    anchors = sorted(clock)
+    for a, b in zip(anchors, anchors[1:]):
+        for k in range(a+1, b):
+            clock[k] = clock[a] + (clock[b] - clock[a]) * (k-a) / (b-a)
+
+    add('<defs><clipPath id="shell"><rect width="1120" height="620" rx="22"/></clipPath></defs>')
+    add('<g clip-path="url(#shell)">')
+    add(f'<rect width="1120" height="620" fill="{base}"/>')
+    add('<g id="task">')
+    add(f'<rect width="1120" height="79" fill="{chrome}"/>')
+    for x,y in ((44,30),(35,46),(53,46)):
+        dot(x,y,5.4,lime)
+    text(85,49,'Open Library',26,ink,620,mono=False)
+    path('M252 30l8 9 -8 9',muted,2)
+    text(284,49,'Fix author matching',26,secondary,450,mono=False)
+    text(1084,47,'H09',21,muted,500,'end')
+    path('M0 79H1120 M560 79V544 M0 544H1120',divider,1.5)
+    close()
+    for col,arm in enumerate(ARMS):
+        main = lime if col else ink
+        totals, _ = runs[arm]
         last = len(totals)
-        finish = TIMES[last]
-        add(f'<g transform="translate({22+524*col} 78)">')
-        add(f'<rect width="512" height="444" rx="15" fill="{p["tile"]}" stroke="{p["border"]}" stroke-width="2"/>')
-        rule(0,512,64)
-        rule(0,512,380)
-        add(f'<path d="M23 23l11 10-11 10m18 0h13" stroke="{c}" stroke-width="3.5" fill="none" stroke-linecap="round"/>')
-        text(70,44,arm,31,c,700)
+        finish = TIMES[last]+.25
+        add(f'<g id="pane-{arm}" transform="translate({560*col} 0)">')
+        text(32,136,arm,32,main,600,mono=False)
         if not still:
-            anim(f'live{col}','opacity',[(0,1),(finish-.16,1),(finish,0),(20.6,0),(21,1)])
-            wrap(f'live{col}')
-            text(486,41,'working',21,muted,500,'end')
-            add(f'<circle cx="383" cy="33" r="6" fill="{blue}" class="pulse"/>')
-            end()
+            anim('live'+arm,'opacity',[(0,1),(finish-.18,1),(finish,0),(DURATION-.25,0),(DURATION,1)])
+            wrap('live'+arm,False)
+            add('<g transform="translate(433 127)"><g class="spin">')
+            path('M0 -9A9 9 0 1 1 -9 0',secondary,2.5)
+            close()
+            close()
+            text(528,134,'Running',20,secondary,450,'end',False)
+            close()
             reveal('done'+arm,finish)
-        wrap('done'+arm,True)
-        text(486,41,'done',22,c,650,'end')
-        end()
+        wrap('done'+arm)
+        path('M452 126l5 5 11 -12',main,2.4)
+        text(528,134,'Done',21,main,550,'end',False)
+        close()
+        path('M32 162H528 M32 430H528',divider,1.4)
 
         rows = ACTIONS[arm]
-        add(f'<clipPath id="view{col}"><rect x="12" y="74" width="488" height="296"/></clipPath>')
+        add(f'<clipPath id="view{col}"><rect x="12" y="170" width="536" height="252"/></clipPath>')
         add(f'<g clip-path="url(#view{col})">')
-        offset=max(0,len(rows)-8)*37
+        offset = (len(rows)-6)*42
         scroll=[(0,'translateY(0px)')]
-        anim('track'+arm,'opacity',[(0,1),(20.58,1),(21,0)])
-        wrap('track'+arm,True)
+        anim('track'+arm,'opacity',[(0,1),(DURATION-.33,1),(DURATION,0)])
+        wrap('track'+arm)
         add(f'<g class="scroll{col}" transform="translate(0 {-offset})">')
         for i,(call,delay,kind,label) in enumerate(rows):
-            if still and i < len(rows)-8:
+            if still and i < len(rows)-6:
                 continue
             t = TIMES[call]+delay
             index=f'{col}x{i}'
-            y = 103+i*37
-            if i>=8:
-                start=max(t-.06,scroll[-1][0]+.001)
-                duration=min(.29,TIMES[rows[i+1][0]]+rows[i+1][1]-t-.01) if i+1<len(rows) else .29
-                scroll.extend([(start,scroll[-1][1]),(start+duration,f'translateY({-37*(i-7)}px)')])
-            if i < 8:
+            if i>=6:
+                start = t-.075
+                duration = .31
+                if i+1<len(rows):
+                    duration = min(duration,TIMES[rows[i+1][0]]+rows[i+1][1]-t-.005)
+                scroll.extend([(start,scroll[-1][1]),(start+duration,f'translateY({-42*(i-5)}px)')])
+            else:
                 reveal('line'+index,t)
-            wrap('line'+index,True)
-            row(kind,label,y,c,index,t)
-            end()
+            wrap('line'+index)
+            row(kind,label,199+i*42,index,t,main)
+            close()
         scroll.append((DURATION,scroll[-1][1]))
-        anim(f'scroll{col}','transform',scroll)
-        end()
-        end()
-        end()
-        # Cumulative estimates at milestones only. No interpolation of observed values.
-        marks=[k for k in TIMES if k<=last]
-        for i,call in enumerate(marks):
+        anim(f'scroll{col}','transform',scroll,'cubic-bezier(.22,.61,.36,1)')
+        close()
+        close()
+        close()
+
+        # Prices are cumulative, read directly at each logged model call.
+        text(32,481,'Model calls',21,muted,450,mono=False)
+        text(302,481,'Est. cost',21,muted,450,mono=False)
+        track = '#31363d' if dark else '#e1e5e8'
+        fill = lime if col else ('#c6cdd6' if dark else '#525d6d')
+        path('M35 510H525',track,7)
+        advances = [(0, 'scaleX(0)')]
+        for call in range(1,last+1):
+            start=clock[call]
+            stop=clock[call+1] if call<last else DURATION
+            duration=min(.25, (stop-start)*.95)
+            if call>1:
+                advances.append((start,advances[-1][1]))
+            advances.append((start+duration,f'scaleX({call/last:.6f})'))
             if still and call!=last:
                 continue
-            name=f'bill{col}x{i}'
-            start=TIMES[call]
-            stop=TIMES[marks[i+1]] if i+1<len(marks) else DURATION
-            keys=([(0,0)] if start else [])+[(start,1),(stop,0)]
-            anim(name,'opacity',keys,'step-end')
+            name=f'bill{col}x{call}'
+            anim(name,'opacity',([(0,0)] if start else [])+[(start,1),(stop,0)],'step-end')
             wrap(name,call==last)
-            text(23,422,f'{call} call'+('s' if call!=1 else ''),26,c,650)
-            text(486,422,f'est. ${totals[call-1]:.2f}',26,c,650,'end')
-            end()
-        end()
-    anim('pulse','opacity',[(i*.5,1 if i%2==0 else .25) for i in range(43)])
-    captions=[(.32,5.93,'Same file. 320 lines vs 2 matching lines.'),
-              (5.93,9.62,'nonhuman starts editing while baseline reads more code.'),
-              (9.62,12.1,'Baseline adds regression tests before editing.'),
-              (12.1,17.35,'nonhuman stops at 16 calls. Baseline keeps testing.'),
-              (17.35,20.95,f'8/8 tests passed on both sides · {saving:.1f}% lower estimated cost')]
+            text(149,483,f'{call}/{last}',26,main,550)
+            text(528,483,f'${totals[call-1]:.2f}',28,ink,550,'end')
+            close()
+        anim('fill'+arm, 'transform', advances + [(DURATION,'scaleX(1)')], 'cubic-bezier(.35,0,.3,1)')
+        add(f'<g transform="translate(35 510)"><g class="fill{arm}">')
+        path('M0 0H490',fill,7)
+        close()
+        close()
+        close()
+
+    anim('spin','transform',[(0,'rotate(0deg)'),(DURATION,'rotate(7920deg)')],'linear')
+    captions=[(.12,5.88,'Same file. 320 lines returned vs 2.'),
+              (5.88,9.68,'nonhuman edits the function first.'),
+              (9.68,12.36,'Baseline writes regression tests first.'),
+              (12.36,18.55,'nonhuman finished in 16 calls. Baseline continues testing.'),
+              (18.55,DURATION,f'Same 8 tests passed. Estimated cost fell {saving:.1f}%.')]
+    add('<g id="captions">')
     for i,(start,stop,label) in enumerate(captions):
         if still and i!=4:
             continue
         name=f'cap{i}'
         reveal(name,start,stop)
         wrap(name,i==4)
-        text(540,579,label,31,signal if i==4 else p['t2'],620,'middle',False)
-        end()
+        text(560,591,label,26,ink if i==4 else secondary,550,'middle',False)
+        close()
+
+    close()
+    close()
+    add(f'<rect x="1" y="1" width="1118" height="618" rx="21" fill="none" stroke="{divider}" stroke-width="2"/>')
     style='<style>@media (prefers-reduced-motion:no-preference){'+''.join(css)+'}</style>' if css else ''
-    return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 608" width="1080" height="608" role="img">\n'
+    return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img">\n'
             '<title>Open Library h09 · two Codex sessions</title>\n'
             '<desc>Selected commands and edits from two runs. Baseline used 37 model calls, nonhuman used 16. '
             'Both passed all eight grading tests. Estimated costs were $1.75 and $0.46.</desc>\n'

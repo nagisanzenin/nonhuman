@@ -32,7 +32,9 @@ We chose Open Library h09 because it had the largest observed saving. For the sa
   <img src="assets/h09-replay-light.svg" alt="Open Library h09. A file lookup returned 320 lines with head and 2 with grep. Baseline used 37 calls ($1.75 estimated), nonhuman used 16 ($0.46). Both passed 8 evaluator tests." width="100%">
 </picture>
 
-The two terminals show selected commands, edits and test results, aligned by model call. Playback speed is illustrative. Both runs hit two network errors in the full suite. Only the baseline reran it offline with the two affected modules excluded.
+Each bar tracks model calls completed in that run. At call 16, nonhuman is done and the baseline has 21 calls left. The replay condenses the logs and uses illustrative timing.
+
+Both runs hit two network errors in the full suite. Only the baseline reran it offline with the two affected modules excluded.
 
 [Run details](results/real_gpt_astra/RESULT.md) · [Token log](results/real_gpt_astra/billed_calls.csv) · [Grades](results/real_gpt_astra/grades_astra.jsonl)
 
