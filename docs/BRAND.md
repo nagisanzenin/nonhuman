@@ -62,7 +62,7 @@ State the sample size, comparison and limits near the chart. Only the Opus proto
 
 ## Terminal replay
 
-The Open Library h09 example follows the full benchmark distribution. Keep the selection rule, the 16-task aggregate and the difference in offline testing visible. Passing the same evaluator tests establishes parity on those tests only.
+Place the Open Library h09 replay immediately after the five model cards and their reading guide, before Install. Keep the selection rule, the 16-task aggregate and the difference in offline testing visible. Passing the same evaluator tests establishes parity on those tests only.
 
 Keep the two terminals visible throughout. The first comparison counts lines from one file within a larger shell batch. Commands, diffs and output are shortened excerpts from the local Codex h09 logs. Action labels summarize the work. Play them in model-call order with deliberate pauses for reading. Only show costs at logged milestones, using cumulative token counts and the benchmark rates. The evaluator result is separate from the agent’s own tests. Use the static final frames first in the README `<picture>` for reduced motion. Keep the final frame visible when CSS animation is disabled. Use script-free SVG with no external dependencies.
 
