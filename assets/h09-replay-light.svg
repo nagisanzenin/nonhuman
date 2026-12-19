@@ -1,0 +1,496 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 608" width="1080" height="608" role="img">
+<title>Open Library h09 · two Codex sessions</title>
+<desc>Selected commands and edits from two runs. Baseline used 37 model calls, nonhuman used 16. Both passed all eight grading tests. Estimated costs were $1.75 and $0.46.</desc>
+<style>@media (prefers-reduced-motion:no-preference){@keyframes live0{0.0000%{opacity:1}79.4762%{opacity:1}80.2381%{opacity:0}98.0952%{opacity:0}100.0000%{opacity:1}}.live0{animation:live0 21s ease-in-out infinite both}@keyframes donebaseline{0.0000%{opacity:0}80.2381%{opacity:0}81.0476%{opacity:1}98.4762%{opacity:1}100.0000%{opacity:0}}.donebaseline{animation:donebaseline 21s ease-in-out infinite both}@keyframes trackbaseline{0.0000%{opacity:1}98.0000%{opacity:1}100.0000%{opacity:0}}.trackbaseline{animation:trackbaseline 21s ease-in-out infinite both}@keyframes line0x0{0.0000%{opacity:0}0.3810%{opacity:0}1.1905%{opacity:1}98.4762%{opacity:1}100.0000%{opacity:0}}.line0x0{animation:line0x0 21s ease-in-out infinite both}@keyframes line0x1{0.0000%{opacity:0}2.4762%{opacity:0}3.2857%{opacity:1}98.4762%{opacity:1}100.0000%{opacity:0}}.line0x1{animation:line0x1 21s ease-in-out infinite both}@keyframes type0x1{0.0000%{transform:translateX(0px)}2.4762%{transform:translateX(0px)}4.1762%{transform:translateX(225.2px)}100.0000%{transform:translateX(225.2px)}}.type0x1{animation:type0x1 21s steps(17,end) infinite both}@keyframes blink0x1{0.0000%{opacity:0}2.4762%{opacity:1}4.5571%{opacity:1}4.9857%{opacity:0}100.0000%{opacity:0}}.blink0x1{animation:blink0x1 21s ease-in-out infinite both}@keyframes line0x2{0.0000%{opacity:0}5.3810%{opacity:0}6.1905%{opacity:1}98.4762%{opacity:1}100.0000%{opacity:0}}.line0x2{animation:line0x2 21s ease-in-out infinite both}@keyframes line0x3{0.0000%{opacity:0}7.8095%{opacity:0}8.6190%{opacity:1}98.4762%{opacity:1}100.0000%{opacity:0}}.line0x3{animation:line0x3 21s ease-in-out infinite both}@keyframes line0x4{0.0000%{opacity:0}8.5714%{opacity:0}9.3810%{opacity:1}98.4762%{opacity:1}100.0000%{opacity:0}}.line0x4{animation:line0x4 21s ease-in-out infinite both}@keyframes line0x5{0.0000%{opacity:0}9.3333%{opacity:0}10.1429%{opacity:1}98.4762%{opacity:1}100.0000%{opacity:0}}.line0x5{animation:line0x5 21s ease-in-out infinite both}@keyframes line0x6{0.0000%{opacity:0}10.0000%{opacity:0}10.8095%{opacity:1}98.4762%{opacity:1}100.0000%{opacity:0}}.line0x6{animation:line0x6 21s ease-in-out infinite both}@keyframes line0x7{0.0000%{opacity:0}11.7143%{opacity:0}12.5238%{opacity:1}98.4762%{opacity:1}100.0000%{opacity:0}}.line0x7{animation:line0x7 21s ease-in-out infinite both}@keyframes type0x10{0.0000%{transform:translateX(0px)}21.9048%{transform:translateX(0px)}23.7143%{transform:translateX(278.2px)}100.0000%{transform:translateX(278.2px)}}.type0x10{animation:type0x10 21s steps(21,end) infinite both}@keyframes blink0x10{0.0000%{opacity:0}21.9048%{opacity:1}24.0952%{opacity:1}24.5238%{opacity:0}100.0000%{opacity:0}}.blink0x10{animation:blink0x10 21s ease-in-out infinite both}@keyframes type0x13{0.0000%{transform:translateX(0px)}27.5238%{transform:translateX(0px)}29.2238%{transform:translateX(225.2px)}100.0000%{transform:translateX(225.2px)}}.type0x13{animation:type0x13 21s steps(17,end) infinite both}@keyframes blink0x13{0.0000%{opacity:0}27.5238%{opacity:1}29.6048%{opacity:1}30.0333%{opacity:0}100.0000%{opacity:0}}.blink0x13{animation:blink0x13 21s ease-in-out infinite both}@keyframes type0x15{0.0000%{transform:translateX(0px)}32.4762%{transform:translateX(0px)}34.2857%{transform:translateX(251.8px)}100.0000%{transform:translateX(251.8px)}}.type0x15{animation:type0x15 21s steps(19,end) infinite both}@keyframes blink0x15{0.0000%{opacity:0}32.4762%{opacity:1}34.6667%{opacity:1}35.0952%{opacity:0}100.0000%{opacity:0}}.blink0x15{animation:blink0x15 21s ease-in-out infinite both}@keyframes type0x17{0.0000%{transform:translateX(0px)}40.1905%{transform:translateX(0px)}42.0000%{transform:translateX(371.0px)}100.0000%{transform:translateX(371.0px)}}.type0x17{animation:type0x17 21s steps(28,end) infinite both}@keyframes blink0x17{0.0000%{opacity:0}40.1905%{opacity:1}42.3810%{opacity:1}42.8095%{opacity:0}100.0000%{opacity:0}}.blink0x17{animation:blink0x17 21s ease-in-out infinite both}@keyframes type0x19{0.0000%{transform:translateX(0px)}48.0952%{transform:translateX(0px)}49.9048%{transform:translateX(278.2px)}100.0000%{transform:translateX(278.2px)}}.type0x19{animation:type0x19 21s steps(21,end) infinite both}@keyframes blink0x19{0.0000%{opacity:0}48.0952%{opacity:1}50.2857%{opacity:1}50.7143%{opacity:0}100.0000%{opacity:0}}.blink0x19{animation:blink0x19 21s ease-in-out infinite both}@keyframes type0x25{0.0000%{transform:translateX(0px)}61.1905%{transform:translateX(0px)}63.0000%{transform:translateX(265.0px)}100.0000%{transform:translateX(265.0px)}}.type0x25{animation:type0x25 21s steps(20,end) infinite both}@keyframes blink0x25{0.0000%{opacity:0}61.1905%{opacity:1}63.3810%{opacity:1}63.8095%{opacity:0}100.0000%{opacity:0}}.blink0x25{animation:blink0x25 21s ease-in-out infinite both}@keyframes type0x28{0.0000%{transform:translateX(0px)}70.4762%{transform:translateX(0px)}72.2857%{transform:translateX(384.2px)}100.0000%{transform:translateX(384.2px)}}.type0x28{animation:type0x28 21s steps(29,end) infinite both}@keyframes blink0x28{0.0000%{opacity:0}70.4762%{opacity:1}72.6667%{opacity:1}73.0952%{opacity:0}100.0000%{opacity:0}}.blink0x28{animation:blink0x28 21s ease-in-out infinite both}@keyframes type0x30{0.0000%{transform:translateX(0px)}75.9524%{transform:translateX(0px)}77.5524%{transform:translateX(212.0px)}100.0000%{transform:translateX(212.0px)}}.type0x30{animation:type0x30 21s steps(16,end) infinite both}@keyframes blink0x30{0.0000%{opacity:0}75.9524%{opacity:1}77.9333%{opacity:1}78.3619%{opacity:0}100.0000%{opacity:0}}.blink0x30{animation:blink0x30 21s ease-in-out infinite both}@keyframes scroll0{0.0000%{transform:translateY(0px)}16.6190%{transform:translateY(0px)}18.0000%{transform:translateY(-37px)}18.8095%{transform:translateY(-37px)}20.1905%{transform:translateY(-74px)}21.6190%{transform:translateY(-74px)}23.0000%{transform:translateY(-111px)}23.8571%{transform:translateY(-111px)}25.2381%{transform:translateY(-148px)}25.4286%{transform:translateY(-148px)}26.8095%{transform:translateY(-185px)}27.2381%{transform:translateY(-185px)}28.6190%{transform:translateY(-222px)}30.0000%{transform:translateY(-222px)}31.3810%{transform:translateY(-259px)}32.1905%{transform:translateY(-259px)}33.5714%{transform:translateY(-296px)}37.8095%{transform:translateY(-296px)}39.1905%{transform:translateY(-333px)}39.9048%{transform:translateY(-333px)}41.2857%{transform:translateY(-370px)}46.3810%{transform:translateY(-370px)}47.7619%{transform:translateY(-407px)}47.8095%{transform:translateY(-407px)}49.1905%{transform:translateY(-444px)}50.0952%{transform:translateY(-444px)}51.4762%{transform:translateY(-481px)}51.6190%{transform:translateY(-481px)}53.0000%{transform:translateY(-518px)}53.2381%{transform:translateY(-518px)}54.2857%{transform:translateY(-555px)}54.3333%{transform:translateY(-555px)}55.7143%{transform:translateY(-592px)}55.8571%{transform:translateY(-592px)}57.2381%{transform:translateY(-629px)}60.9048%{transform:translateY(-629px)}62.2857%{transform:translateY(-666px)}63.7619%{transform:translateY(-666px)}65.1429%{transform:translateY(-703px)}68.5238%{transform:translateY(-703px)}69.9048%{transform:translateY(-740px)}70.1905%{transform:translateY(-740px)}71.5714%{transform:translateY(-777px)}72.0952%{transform:translateY(-777px)}73.4762%{transform:translateY(-814px)}75.6667%{transform:translateY(-814px)}77.0476%{transform:translateY(-851px)}79.9524%{transform:translateY(-851px)}81.3333%{transform:translateY(-888px)}82.2381%{transform:translateY(-888px)}83.6190%{transform:translateY(-925px)}100.0000%{transform:translateY(-925px)}}.scroll0{animation:scroll0 21s ease-in-out infinite both}@keyframes bill0x0{0.0000%{opacity:1}16.9048%{opacity:0}}.bill0x0{animation:bill0x0 21s step-end infinite both}@keyframes bill0x1{0.0000%{opacity:0}16.9048%{opacity:1}21.9048%{opacity:0}}.bill0x1{animation:bill0x1 21s step-end infinite both}@keyframes bill0x2{0.0000%{opacity:0}21.9048%{opacity:1}25.7143%{opacity:0}}.bill0x2{animation:bill0x2 21s step-end infinite both}@keyframes bill0x3{0.0000%{opacity:0}25.7143%{opacity:1}28.0952%{opacity:0}}.bill0x3{animation:bill0x3 21s step-end infinite both}@keyframes bill0x4{0.0000%{opacity:0}28.0952%{opacity:1}38.0952%{opacity:0}}.bill0x4{animation:bill0x4 21s step-end infinite both}@keyframes bill0x5{0.0000%{opacity:0}38.0952%{opacity:1}43.3333%{opacity:0}}.bill0x5{animation:bill0x5 21s step-end infinite both}@keyframes bill0x6{0.0000%{opacity:0}43.3333%{opacity:1}46.6667%{opacity:0}}.bill0x6{animation:bill0x6 21s step-end infinite both}@keyframes bill0x7{0.0000%{opacity:0}46.6667%{opacity:1}51.9048%{opacity:0}}.bill0x7{animation:bill0x7 21s step-end infinite both}@keyframes bill0x8{0.0000%{opacity:0}51.9048%{opacity:1}57.6190%{opacity:0}}.bill0x8{animation:bill0x8 21s step-end infinite both}@keyframes bill0x9{0.0000%{opacity:0}57.6190%{opacity:1}61.1905%{opacity:0}}.bill0x9{animation:bill0x9 21s step-end infinite both}@keyframes bill0x10{0.0000%{opacity:0}61.1905%{opacity:1}64.0476%{opacity:0}}.bill0x10{animation:bill0x10 21s step-end infinite both}@keyframes bill0x11{0.0000%{opacity:0}64.0476%{opacity:1}68.8095%{opacity:0}}.bill0x11{animation:bill0x11 21s step-end infinite both}@keyframes bill0x12{0.0000%{opacity:0}68.8095%{opacity:1}72.3810%{opacity:0}}.bill0x12{animation:bill0x12 21s step-end infinite both}@keyframes bill0x13{0.0000%{opacity:0}72.3810%{opacity:1}75.9524%{opacity:0}}.bill0x13{animation:bill0x13 21s step-end infinite both}@keyframes bill0x14{0.0000%{opacity:0}75.9524%{opacity:1}80.2381%{opacity:0}}.bill0x14{animation:bill0x14 21s step-end infinite both}@keyframes bill0x15{0.0000%{opacity:0}80.2381%{opacity:1}100.0000%{opacity:0}}.bill0x15{animation:bill0x15 21s step-end infinite both}@keyframes live1{0.0000%{opacity:1}56.8571%{opacity:1}57.6190%{opacity:0}98.0952%{opacity:0}100.0000%{opacity:1}}.live1{animation:live1 21s ease-in-out infinite both}@keyframes donenonhuman{0.0000%{opacity:0}57.6190%{opacity:0}58.4286%{opacity:1}98.4762%{opacity:1}100.0000%{opacity:0}}.donenonhuman{animation:donenonhuman 21s ease-in-out infinite both}@keyframes tracknonhuman{0.0000%{opacity:1}98.0000%{opacity:1}100.0000%{opacity:0}}.tracknonhuman{animation:tracknonhuman 21s ease-in-out infinite both}@keyframes line1x0{0.0000%{opacity:0}0.3810%{opacity:0}1.1905%{opacity:1}98.4762%{opacity:1}100.0000%{opacity:0}}.line1x0{animation:line1x0 21s ease-in-out infinite both}@keyframes line1x1{0.0000%{opacity:0}2.4762%{opacity:0}3.2857%{opacity:1}98.4762%{opacity:1}100.0000%{opacity:0}}.line1x1{animation:line1x1 21s ease-in-out infinite both}@keyframes type1x1{0.0000%{transform:translateX(0px)}2.4762%{transform:translateX(0px)}3.4762%{transform:translateX(132.5px)}100.0000%{transform:translateX(132.5px)}}.type1x1{animation:type1x1 21s steps(10,end) infinite both}@keyframes blink1x1{0.0000%{opacity:0}2.4762%{opacity:1}3.8571%{opacity:1}4.2857%{opacity:0}100.0000%{opacity:0}}.blink1x1{animation:blink1x1 21s ease-in-out infinite both}@keyframes line1x2{0.0000%{opacity:0}5.3810%{opacity:0}6.1905%{opacity:1}98.4762%{opacity:1}100.0000%{opacity:0}}.line1x2{animation:line1x2 21s ease-in-out infinite both}@keyframes line1x3{0.0000%{opacity:0}6.5714%{opacity:0}7.3810%{opacity:1}98.4762%{opacity:1}100.0000%{opacity:0}}.line1x3{animation:line1x3 21s ease-in-out infinite both}@keyframes line1x4{0.0000%{opacity:0}8.0000%{opacity:0}8.8095%{opacity:1}98.4762%{opacity:1}100.0000%{opacity:0}}.line1x4{animation:line1x4 21s ease-in-out infinite both}@keyframes line1x5{0.0000%{opacity:0}16.9048%{opacity:0}17.7143%{opacity:1}98.4762%{opacity:1}100.0000%{opacity:0}}.line1x5{animation:line1x5 21s ease-in-out infinite both}@keyframes line1x6{0.0000%{opacity:0}19.0952%{opacity:0}19.9048%{opacity:1}98.4762%{opacity:1}100.0000%{opacity:0}}.line1x6{animation:line1x6 21s ease-in-out infinite both}@keyframes line1x7{0.0000%{opacity:0}21.9048%{opacity:0}22.7143%{opacity:1}98.4762%{opacity:1}100.0000%{opacity:0}}.line1x7{animation:line1x7 21s ease-in-out infinite both}@keyframes type1x7{0.0000%{transform:translateX(0px)}21.9048%{transform:translateX(0px)}23.7143%{transform:translateX(318.0px)}100.0000%{transform:translateX(318.0px)}}.type1x7{animation:type1x7 21s steps(24,end) infinite both}@keyframes blink1x7{0.0000%{opacity:0}21.9048%{opacity:1}24.0952%{opacity:1}24.5238%{opacity:0}100.0000%{opacity:0}}.blink1x7{animation:blink1x7 21s ease-in-out infinite both}@keyframes type1x12{0.0000%{transform:translateX(0px)}32.5714%{transform:translateX(0px)}33.6714%{transform:translateX(145.8px)}100.0000%{transform:translateX(145.8px)}}.type1x12{animation:type1x12 21s steps(11,end) infinite both}@keyframes blink1x12{0.0000%{opacity:0}32.5714%{opacity:1}34.0524%{opacity:1}34.4810%{opacity:0}100.0000%{opacity:0}}.blink1x12{animation:blink1x12 21s ease-in-out infinite both}@keyframes type1x14{0.0000%{transform:translateX(0px)}38.0952%{transform:translateX(0px)}38.9952%{transform:translateX(119.2px)}100.0000%{transform:translateX(119.2px)}}.type1x14{animation:type1x14 21s steps(9,end) infinite both}@keyframes blink1x14{0.0000%{opacity:0}38.0952%{opacity:1}39.3762%{opacity:1}39.8048%{opacity:0}100.0000%{opacity:0}}.blink1x14{animation:blink1x14 21s ease-in-out infinite both}@keyframes type1x16{0.0000%{transform:translateX(0px)}43.3333%{transform:translateX(0px)}44.5333%{transform:translateX(159.0px)}100.0000%{transform:translateX(159.0px)}}.type1x16{animation:type1x16 21s steps(12,end) infinite both}@keyframes blink1x16{0.0000%{opacity:0}43.3333%{opacity:1}44.9143%{opacity:1}45.3429%{opacity:0}100.0000%{opacity:0}}.blink1x16{animation:blink1x16 21s ease-in-out infinite both}@keyframes type1x17{0.0000%{transform:translateX(0px)}46.0476%{transform:translateX(0px)}47.4476%{transform:translateX(185.5px)}100.0000%{transform:translateX(185.5px)}}.type1x17{animation:type1x17 21s steps(14,end) infinite both}@keyframes blink1x17{0.0000%{opacity:0}46.0476%{opacity:1}47.8286%{opacity:1}48.2571%{opacity:0}100.0000%{opacity:0}}.blink1x17{animation:blink1x17 21s ease-in-out infinite both}@keyframes type1x19{0.0000%{transform:translateX(0px)}51.9048%{transform:translateX(0px)}53.7048%{transform:translateX(238.5px)}100.0000%{transform:translateX(238.5px)}}.type1x19{animation:type1x19 21s steps(18,end) infinite both}@keyframes blink1x19{0.0000%{opacity:0}51.9048%{opacity:1}54.0857%{opacity:1}54.5143%{opacity:0}100.0000%{opacity:0}}.blink1x19{animation:blink1x19 21s ease-in-out infinite both}@keyframes scroll1{0.0000%{transform:translateY(0px)}25.4286%{transform:translateY(0px)}26.8095%{transform:translateY(-37px)}27.8095%{transform:translateY(-37px)}29.1905%{transform:translateY(-74px)}29.4286%{transform:translateY(-74px)}30.4762%{transform:translateY(-111px)}30.5238%{transform:translateY(-111px)}31.9048%{transform:translateY(-148px)}32.2857%{transform:translateY(-148px)}33.6667%{transform:translateY(-185px)}34.6667%{transform:translateY(-185px)}36.0476%{transform:translateY(-222px)}37.8095%{transform:translateY(-222px)}39.1905%{transform:translateY(-259px)}40.7619%{transform:translateY(-259px)}42.1429%{transform:translateY(-296px)}43.0476%{transform:translateY(-296px)}44.4286%{transform:translateY(-333px)}45.7619%{transform:translateY(-333px)}47.1429%{transform:translateY(-370px)}48.1429%{transform:translateY(-370px)}49.5238%{transform:translateY(-407px)}51.6190%{transform:translateY(-407px)}53.0000%{transform:translateY(-444px)}53.8571%{transform:translateY(-444px)}55.2381%{transform:translateY(-481px)}57.3333%{transform:translateY(-481px)}58.7143%{transform:translateY(-518px)}59.6190%{transform:translateY(-518px)}61.0000%{transform:translateY(-555px)}100.0000%{transform:translateY(-555px)}}.scroll1{animation:scroll1 21s ease-in-out infinite both}@keyframes bill1x0{0.0000%{opacity:1}16.9048%{opacity:0}}.bill1x0{animation:bill1x0 21s step-end infinite both}@keyframes bill1x1{0.0000%{opacity:0}16.9048%{opacity:1}21.9048%{opacity:0}}.bill1x1{animation:bill1x1 21s step-end infinite both}@keyframes bill1x2{0.0000%{opacity:0}21.9048%{opacity:1}25.7143%{opacity:0}}.bill1x2{animation:bill1x2 21s step-end infinite both}@keyframes bill1x3{0.0000%{opacity:0}25.7143%{opacity:1}28.0952%{opacity:0}}.bill1x3{animation:bill1x3 21s step-end infinite both}@keyframes bill1x4{0.0000%{opacity:0}28.0952%{opacity:1}38.0952%{opacity:0}}.bill1x4{animation:bill1x4 21s step-end infinite both}@keyframes bill1x5{0.0000%{opacity:0}38.0952%{opacity:1}43.3333%{opacity:0}}.bill1x5{animation:bill1x5 21s step-end infinite both}@keyframes bill1x6{0.0000%{opacity:0}43.3333%{opacity:1}46.6667%{opacity:0}}.bill1x6{animation:bill1x6 21s step-end infinite both}@keyframes bill1x7{0.0000%{opacity:0}46.6667%{opacity:1}51.9048%{opacity:0}}.bill1x7{animation:bill1x7 21s step-end infinite both}@keyframes bill1x8{0.0000%{opacity:0}51.9048%{opacity:1}57.6190%{opacity:0}}.bill1x8{animation:bill1x8 21s step-end infinite both}@keyframes bill1x9{0.0000%{opacity:0}57.6190%{opacity:1}100.0000%{opacity:0}}.bill1x9{animation:bill1x9 21s step-end infinite both}@keyframes pulse{0.0000%{opacity:1}2.3810%{opacity:0.25}4.7619%{opacity:1}7.1429%{opacity:0.25}9.5238%{opacity:1}11.9048%{opacity:0.25}14.2857%{opacity:1}16.6667%{opacity:0.25}19.0476%{opacity:1}21.4286%{opacity:0.25}23.8095%{opacity:1}26.1905%{opacity:0.25}28.5714%{opacity:1}30.9524%{opacity:0.25}33.3333%{opacity:1}35.7143%{opacity:0.25}38.0952%{opacity:1}40.4762%{opacity:0.25}42.8571%{opacity:1}45.2381%{opacity:0.25}47.6190%{opacity:1}50.0000%{opacity:0.25}52.3810%{opacity:1}54.7619%{opacity:0.25}57.1429%{opacity:1}59.5238%{opacity:0.25}61.9048%{opacity:1}64.2857%{opacity:0.25}66.6667%{opacity:1}69.0476%{opacity:0.25}71.4286%{opacity:1}73.8095%{opacity:0.25}76.1905%{opacity:1}78.5714%{opacity:0.25}80.9524%{opacity:1}83.3333%{opacity:0.25}85.7143%{opacity:1}88.0952%{opacity:0.25}90.4762%{opacity:1}92.8571%{opacity:0.25}95.2381%{opacity:1}97.6190%{opacity:0.25}100.0000%{opacity:1}}.pulse{animation:pulse 21s ease-in-out infinite both}@keyframes cap0{0.0000%{opacity:0}1.5238%{opacity:0}2.3333%{opacity:1}26.7143%{opacity:1}28.2381%{opacity:0}}.cap0{animation:cap0 21s ease-in-out infinite both}@keyframes cap1{0.0000%{opacity:0}28.2381%{opacity:0}29.0476%{opacity:1}44.2857%{opacity:1}45.8095%{opacity:0}}.cap1{animation:cap1 21s ease-in-out infinite both}@keyframes cap2{0.0000%{opacity:0}45.8095%{opacity:0}46.6190%{opacity:1}56.0952%{opacity:1}57.6190%{opacity:0}}.cap2{animation:cap2 21s ease-in-out infinite both}@keyframes cap3{0.0000%{opacity:0}57.6190%{opacity:0}58.4286%{opacity:1}81.0952%{opacity:1}82.6190%{opacity:0}}.cap3{animation:cap3 21s ease-in-out infinite both}@keyframes cap4{0.0000%{opacity:0}82.6190%{opacity:0}83.4286%{opacity:1}98.2381%{opacity:1}99.7619%{opacity:0}}.cap4{animation:cap4 21s ease-in-out infinite both}}</style>
+<rect width="1080" height="608" rx="17" fill="#ffffff"/>
+<text x="23" y="52" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="38" font-weight="700" text-anchor="start" letter-spacing="-1.14" xml:space="preserve">›</text>
+<text x="58" y="51" fill="#09090b" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="31" font-weight="650" text-anchor="start" letter-spacing="-0.93" xml:space="preserve">Fix author matching in Open Library</text>
+<text x="1055" y="48" fill="#60606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="24" font-weight="500" text-anchor="end" letter-spacing="-0.72" xml:space="preserve">h09</text>
+<g transform="translate(22 78)">
+<rect width="512" height="444" rx="15" fill="#faf9f5" stroke="#e4e4e7" stroke-width="2"/>
+<path d="M0 64H512" stroke="#e4e4e7" stroke-width="2"/>
+<path d="M0 380H512" stroke="#e4e4e7" stroke-width="2"/>
+<path d="M23 23l11 10-11 10m18 0h13" stroke="#09090b" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<text x="70" y="44" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="31" font-weight="700" text-anchor="start" letter-spacing="-0.93" xml:space="preserve">baseline</text>
+<g class="live0" opacity="0">
+<text x="486" y="41" fill="#60606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="21" font-weight="500" text-anchor="end" letter-spacing="-0.63" xml:space="preserve">working</text>
+<circle cx="383" cy="33" r="6" fill="#1559A0" class="pulse"/>
+</g>
+<g class="donebaseline" opacity="1">
+<text x="486" y="41" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="22" font-weight="650" text-anchor="end" letter-spacing="-0.66" xml:space="preserve">done</text>
+</g>
+<clipPath id="view0"><rect x="12" y="74" width="488" height="296"/></clipPath>
+<g clip-path="url(#view0)">
+<g class="trackbaseline" opacity="1">
+<g class="scroll0" transform="translate(0 -925)">
+<g class="line0x0" opacity="1">
+<circle cx="29" cy="95" r="6" fill="#09090b"/>
+<text x="48" y="103" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="24" font-weight="700" text-anchor="start" letter-spacing="-0.72" xml:space="preserve">Read</text>
+<text x="117" y="103" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">mock_infobase.py</text>
+</g>
+<g class="line0x1" opacity="1">
+<text x="24" y="140" fill="#1559A0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="650" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">$</text>
+<clipPath id="clip0x1"><rect class="type0x1" x="-405" y="114" width="454" height="34"/></clipPath>
+<g class="blink0x1" opacity="0">
+<rect class="type0x1" x="50" y="121" width="10" height="22" fill="#1559A0"/>
+</g>
+<g clip-path="url(#clip0x1)">
+<text x="49" y="140" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">cat … | head -320</text>
+</g>
+</g>
+<g class="line0x2" opacity="1">
+<text x="48" y="177" fill="#60606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="22" font-weight="500" text-anchor="start" letter-spacing="-0.66" xml:space="preserve">  4  import datetime</text>
+</g>
+<g class="line0x3" opacity="1">
+<text x="48" y="214" fill="#60606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="22" font-weight="500" text-anchor="start" letter-spacing="-0.66" xml:space="preserve">  …</text>
+</g>
+<g class="line0x4" opacity="1">
+<text x="48" y="251" fill="#3f3f46" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="22" font-weight="500" text-anchor="start" letter-spacing="-0.66" xml:space="preserve"> 21  class MockSite:</text>
+</g>
+<g class="line0x5" opacity="1">
+<text x="48" y="288" fill="#60606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="22" font-weight="500" text-anchor="start" letter-spacing="-0.66" xml:space="preserve">  …</text>
+</g>
+<g class="line0x6" opacity="1">
+<text x="48" y="325" fill="#3f3f46" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="22" font-weight="500" text-anchor="start" letter-spacing="-0.66" xml:space="preserve">167  def things(self, query):</text>
+</g>
+<g class="line0x7" opacity="1">
+<path d="M29 345v10h10" fill="none" stroke="#60606a" stroke-width="2"/>
+<text x="51" y="362" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="600" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">320 lines returned</text>
+</g>
+<g class="line0x8" opacity="1">
+<circle cx="29" cy="391" r="6" fill="#09090b"/>
+<text x="48" y="399" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="24" font-weight="700" text-anchor="start" letter-spacing="-0.72" xml:space="preserve">Read</text>
+<text x="117" y="399" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">load_book.py</text>
+</g>
+<g class="line0x9" opacity="1">
+<text x="48" y="436" fill="#3f3f46" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="22" font-weight="500" text-anchor="start" letter-spacing="-0.66" xml:space="preserve">134  def find_author(name):</text>
+</g>
+<g class="line0x10" opacity="1">
+<text x="24" y="473" fill="#1559A0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="650" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">$</text>
+<clipPath id="clip0x10"><rect class="type0x10" x="-405" y="447" width="454" height="34"/></clipPath>
+<g class="blink0x10" opacity="0">
+<rect class="type0x10" x="50" y="454" width="10" height="22" fill="#1559A0"/>
+</g>
+<g clip-path="url(#clip0x10)">
+<text x="49" y="473" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">python -m pytest -q …</text>
+</g>
+</g>
+<g class="line0x11" opacity="1">
+<path d="M29 493v10h10" fill="none" stroke="#60606a" stroke-width="2"/>
+<text x="51" y="510" fill="#086C46" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="600" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">20 passed</text>
+</g>
+<g class="line0x12" opacity="1">
+<circle cx="29" cy="539" r="6" fill="#09090b"/>
+<text x="48" y="547" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="24" font-weight="700" text-anchor="start" letter-spacing="-0.72" xml:space="preserve">Read</text>
+<text x="117" y="547" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">connection.py</text>
+</g>
+<g class="line0x13" opacity="1">
+<text x="24" y="584" fill="#1559A0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="650" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">$</text>
+<clipPath id="clip0x13"><rect class="type0x13" x="-405" y="558" width="454" height="34"/></clipPath>
+<g class="blink0x13" opacity="0">
+<rect class="type0x13" x="50" y="565" width="10" height="22" fill="#1559A0"/>
+</g>
+<g clip-path="url(#clip0x13)">
+<text x="49" y="584" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">cat … | head -240</text>
+</g>
+</g>
+<g class="line0x14" opacity="1">
+<circle cx="29" cy="613" r="6" fill="#09090b"/>
+<text x="48" y="621" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="24" font-weight="700" text-anchor="start" letter-spacing="-0.72" xml:space="preserve">Read</text>
+<text x="117" y="621" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">dbstore.py</text>
+</g>
+<g class="line0x15" opacity="1">
+<text x="24" y="658" fill="#1559A0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="650" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">$</text>
+<clipPath id="clip0x15"><rect class="type0x15" x="-405" y="632" width="454" height="34"/></clipPath>
+<g class="blink0x15" opacity="0">
+<rect class="type0x15" x="50" y="639" width="10" height="22" fill="#1559A0"/>
+</g>
+<g clip-path="url(#clip0x15)">
+<text x="49" y="658" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">sed -n &#x27;650,751p&#x27; …</text>
+</g>
+</g>
+<g class="line0x16" opacity="1">
+<circle cx="29" cy="687" r="6" fill="#09090b"/>
+<text x="48" y="695" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="24" font-weight="700" text-anchor="start" letter-spacing="-0.72" xml:space="preserve">Read</text>
+<text x="117" y="695" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">add_book/__init__.py</text>
+</g>
+<g class="line0x17" opacity="1">
+<text x="24" y="732" fill="#1559A0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="650" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">$</text>
+<clipPath id="clip0x17"><rect class="type0x17" x="-405" y="706" width="454" height="34"/></clipPath>
+<g class="blink0x17" opacity="0">
+<rect class="type0x17" x="50" y="713" width="10" height="22" fill="#1559A0"/>
+</g>
+<g clip-path="url(#clip0x17)">
+<text x="49" y="732" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">sed -n &#x27;655,700p;940,985p&#x27; …</text>
+</g>
+</g>
+<g class="line0x18" opacity="1">
+<circle cx="29" cy="761" r="6" fill="#09090b"/>
+<text x="48" y="769" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="24" font-weight="700" text-anchor="start" letter-spacing="-0.72" xml:space="preserve">Edit</text>
+<text x="117" y="769" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">test_load_book.py</text>
+</g>
+<g class="line0x19" opacity="1">
+<text x="24" y="806" fill="#1559A0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="650" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">$</text>
+<clipPath id="clip0x19"><rect class="type0x19" x="-405" y="780" width="454" height="34"/></clipPath>
+<g class="blink0x19" opacity="0">
+<rect class="type0x19" x="50" y="787" width="10" height="22" fill="#1559A0"/>
+</g>
+<g clip-path="url(#clip0x19)">
+<text x="49" y="806" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">python -m pytest -q …</text>
+</g>
+</g>
+<g class="line0x20" opacity="1">
+<path d="M29 826v10h10" fill="none" stroke="#60606a" stroke-width="2"/>
+<text x="51" y="843" fill="#B73020" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="600" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">9 failed, 28 passed</text>
+</g>
+<g class="line0x21" opacity="1">
+<circle cx="29" cy="872" r="6" fill="#09090b"/>
+<text x="48" y="880" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="24" font-weight="700" text-anchor="start" letter-spacing="-0.72" xml:space="preserve">Edit</text>
+<text x="117" y="880" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">load_book.py</text>
+</g>
+<g class="line0x22" opacity="1">
+<rect x="16" y="892" width="474" height="32" fill="#B73020" opacity=".09" rx="4"/>
+<text x="24" y="917" fill="#B73020" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="650" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">−</text>
+<text x="49" y="917" fill="#B73020" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">def find_author(name):</text>
+</g>
+<g class="line0x23" opacity="1">
+<rect x="16" y="929" width="474" height="32" fill="#086C46" opacity=".09" rx="4"/>
+<text x="24" y="954" fill="#086C46" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="650" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">+</text>
+<text x="49" y="954" fill="#086C46" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">def find_author(author: dict) …</text>
+</g>
+<g class="line0x24" opacity="1">
+<path d="M29 974v10h10" fill="none" stroke="#60606a" stroke-width="2"/>
+<text x="51" y="991" fill="#086C46" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="600" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">37 focused tests passed</text>
+</g>
+<g class="line0x25" opacity="1">
+<text x="24" y="1028" fill="#1559A0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="650" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">$</text>
+<clipPath id="clip0x25"><rect class="type0x25" x="-405" y="1002" width="454" height="34"/></clipPath>
+<g class="blink0x25" opacity="0">
+<rect class="type0x25" x="50" y="1009" width="10" height="22" fill="#1559A0"/>
+</g>
+<g clip-path="url(#clip0x25)">
+<text x="49" y="1028" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">python -m pytest . …</text>
+</g>
+</g>
+<g class="line0x26" opacity="1">
+<path d="M29 1048v10h10" fill="none" stroke="#60606a" stroke-width="2"/>
+<text x="51" y="1065" fill="#B73020" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="600" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">2 network errors</text>
+</g>
+<g class="line0x27" opacity="1">
+<circle cx="29" cy="1094" r="6" fill="#09090b"/>
+<text x="48" y="1102" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="24" font-weight="700" text-anchor="start" letter-spacing="-0.72" xml:space="preserve">Run</text>
+<text x="103" y="1102" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">Offline tests</text>
+</g>
+<g class="line0x28" opacity="1">
+<text x="24" y="1139" fill="#1559A0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="650" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">$</text>
+<clipPath id="clip0x28"><rect class="type0x28" x="-405" y="1113" width="454" height="34"/></clipPath>
+<g class="blink0x28" opacity="0">
+<rect class="type0x28" x="50" y="1120" width="10" height="22" fill="#1559A0"/>
+</g>
+<g clip-path="url(#clip0x28)">
+<text x="49" y="1139" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">python -m pytest . --ignore=…</text>
+</g>
+</g>
+<g class="line0x29" opacity="1">
+<path d="M29 1159v10h10" fill="none" stroke="#60606a" stroke-width="2"/>
+<text x="51" y="1176" fill="#086C46" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="600" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">1,868 passed offline</text>
+</g>
+<g class="line0x30" opacity="1">
+<text x="24" y="1213" fill="#1559A0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="650" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">$</text>
+<clipPath id="clip0x30"><rect class="type0x30" x="-405" y="1187" width="454" height="34"/></clipPath>
+<g class="blink0x30" opacity="0">
+<rect class="type0x30" x="50" y="1194" width="10" height="22" fill="#1559A0"/>
+</g>
+<g clip-path="url(#clip0x30)">
+<text x="49" y="1213" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">git diff --check</text>
+</g>
+</g>
+<g class="line0x31" opacity="1">
+<text x="22" y="1250" fill="#09090b" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">✓</text>
+<text x="51" y="1250" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="24" font-weight="700" text-anchor="start" letter-spacing="-0.72" xml:space="preserve">Fix submitted</text>
+</g>
+<g class="line0x32" opacity="1">
+<text x="22" y="1287" fill="#09090b" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">✓</text>
+<text x="51" y="1287" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="24" font-weight="700" text-anchor="start" letter-spacing="-0.72" xml:space="preserve">8/8 grading tests passed</text>
+</g>
+</g>
+</g>
+</g>
+<g class="bill0x0" opacity="0">
+<text x="23" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">1 call</text>
+<text x="486" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="end" letter-spacing="-0.78" xml:space="preserve">est. $0.03</text>
+</g>
+<g class="bill0x1" opacity="0">
+<text x="23" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">2 calls</text>
+<text x="486" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="end" letter-spacing="-0.78" xml:space="preserve">est. $0.05</text>
+</g>
+<g class="bill0x2" opacity="0">
+<text x="23" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">5 calls</text>
+<text x="486" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="end" letter-spacing="-0.78" xml:space="preserve">est. $0.16</text>
+</g>
+<g class="bill0x3" opacity="0">
+<text x="23" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">9 calls</text>
+<text x="486" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="end" letter-spacing="-0.78" xml:space="preserve">est. $0.34</text>
+</g>
+<g class="bill0x4" opacity="0">
+<text x="23" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">10 calls</text>
+<text x="486" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="end" letter-spacing="-0.78" xml:space="preserve">est. $0.38</text>
+</g>
+<g class="bill0x5" opacity="0">
+<text x="23" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">12 calls</text>
+<text x="486" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="end" letter-spacing="-0.78" xml:space="preserve">est. $0.48</text>
+</g>
+<g class="bill0x6" opacity="0">
+<text x="23" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">13 calls</text>
+<text x="486" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="end" letter-spacing="-0.78" xml:space="preserve">est. $0.53</text>
+</g>
+<g class="bill0x7" opacity="0">
+<text x="23" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">14 calls</text>
+<text x="486" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="end" letter-spacing="-0.78" xml:space="preserve">est. $0.60</text>
+</g>
+<g class="bill0x8" opacity="0">
+<text x="23" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">15 calls</text>
+<text x="486" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="end" letter-spacing="-0.78" xml:space="preserve">est. $0.67</text>
+</g>
+<g class="bill0x9" opacity="0">
+<text x="23" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">16 calls</text>
+<text x="486" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="end" letter-spacing="-0.78" xml:space="preserve">est. $0.71</text>
+</g>
+<g class="bill0x10" opacity="0">
+<text x="23" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">20 calls</text>
+<text x="486" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="end" letter-spacing="-0.78" xml:space="preserve">est. $0.87</text>
+</g>
+<g class="bill0x11" opacity="0">
+<text x="23" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">21 calls</text>
+<text x="486" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="end" letter-spacing="-0.78" xml:space="preserve">est. $0.90</text>
+</g>
+<g class="bill0x12" opacity="0">
+<text x="23" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">30 calls</text>
+<text x="486" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="end" letter-spacing="-0.78" xml:space="preserve">est. $1.41</text>
+</g>
+<g class="bill0x13" opacity="0">
+<text x="23" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">31 calls</text>
+<text x="486" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="end" letter-spacing="-0.78" xml:space="preserve">est. $1.45</text>
+</g>
+<g class="bill0x14" opacity="0">
+<text x="23" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">36 calls</text>
+<text x="486" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="end" letter-spacing="-0.78" xml:space="preserve">est. $1.72</text>
+</g>
+<g class="bill0x15" opacity="1">
+<text x="23" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">37 calls</text>
+<text x="486" y="422" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="end" letter-spacing="-0.78" xml:space="preserve">est. $1.75</text>
+</g>
+</g>
+<g transform="translate(546 78)">
+<rect width="512" height="444" rx="15" fill="#faf9f5" stroke="#e4e4e7" stroke-width="2"/>
+<path d="M0 64H512" stroke="#e4e4e7" stroke-width="2"/>
+<path d="M0 380H512" stroke="#e4e4e7" stroke-width="2"/>
+<path d="M23 23l11 10-11 10m18 0h13" stroke="#4d7c0f" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<text x="70" y="44" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="31" font-weight="700" text-anchor="start" letter-spacing="-0.93" xml:space="preserve">nonhuman</text>
+<g class="live1" opacity="0">
+<text x="486" y="41" fill="#60606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="21" font-weight="500" text-anchor="end" letter-spacing="-0.63" xml:space="preserve">working</text>
+<circle cx="383" cy="33" r="6" fill="#1559A0" class="pulse"/>
+</g>
+<g class="donenonhuman" opacity="1">
+<text x="486" y="41" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="22" font-weight="650" text-anchor="end" letter-spacing="-0.66" xml:space="preserve">done</text>
+</g>
+<clipPath id="view1"><rect x="12" y="74" width="488" height="296"/></clipPath>
+<g clip-path="url(#view1)">
+<g class="tracknonhuman" opacity="1">
+<g class="scroll1" transform="translate(0 -555)">
+<g class="line1x0" opacity="1">
+<circle cx="29" cy="95" r="6" fill="#4d7c0f"/>
+<text x="48" y="103" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="24" font-weight="700" text-anchor="start" letter-spacing="-0.72" xml:space="preserve">Search</text>
+<text x="145" y="103" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">mock_infobase.py</text>
+</g>
+<g class="line1x1" opacity="1">
+<text x="24" y="140" fill="#1559A0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="650" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">$</text>
+<clipPath id="clip1x1"><rect class="type1x1" x="-405" y="114" width="454" height="34"/></clipPath>
+<g class="blink1x1" opacity="0">
+<rect class="type1x1" x="50" y="121" width="10" height="22" fill="#1559A0"/>
+</g>
+<g clip-path="url(#clip1x1)">
+<text x="49" y="140" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">grep -nE …</text>
+</g>
+</g>
+<g class="line1x2" opacity="1">
+<text x="48" y="177" fill="#3f3f46" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="22" font-weight="500" text-anchor="start" letter-spacing="-0.66" xml:space="preserve"> 21  class MockSite:</text>
+</g>
+<g class="line1x3" opacity="1">
+<text x="48" y="214" fill="#3f3f46" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="22" font-weight="500" text-anchor="start" letter-spacing="-0.66" xml:space="preserve">167  def things(self, query):</text>
+</g>
+<g class="line1x4" opacity="1">
+<path d="M29 234v10h10" fill="none" stroke="#60606a" stroke-width="2"/>
+<text x="51" y="251" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="600" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">2 lines returned</text>
+</g>
+<g class="line1x5" opacity="1">
+<circle cx="29" cy="280" r="6" fill="#4d7c0f"/>
+<text x="48" y="288" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="24" font-weight="700" text-anchor="start" letter-spacing="-0.72" xml:space="preserve">Read</text>
+<text x="117" y="288" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">load_book.py</text>
+</g>
+<g class="line1x6" opacity="1">
+<text x="48" y="325" fill="#3f3f46" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="22" font-weight="500" text-anchor="start" letter-spacing="-0.66" xml:space="preserve">134  def find_author(name):</text>
+</g>
+<g class="line1x7" opacity="1">
+<text x="24" y="362" fill="#1559A0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="650" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">$</text>
+<clipPath id="clip1x7"><rect class="type1x7" x="-405" y="336" width="454" height="34"/></clipPath>
+<g class="blink1x7" opacity="0">
+<rect class="type1x7" x="50" y="343" width="10" height="22" fill="#1559A0"/>
+</g>
+<g clip-path="url(#clip1x7)">
+<text x="49" y="362" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">git grep -inE … | head …</text>
+</g>
+</g>
+<g class="line1x8" opacity="1">
+<circle cx="29" cy="391" r="6" fill="#4d7c0f"/>
+<text x="48" y="399" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="24" font-weight="700" text-anchor="start" letter-spacing="-0.72" xml:space="preserve">Read</text>
+<text x="117" y="399" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">dbstore.py</text>
+</g>
+<g class="line1x9" opacity="1">
+<circle cx="29" cy="428" r="6" fill="#4d7c0f"/>
+<text x="48" y="436" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="24" font-weight="700" text-anchor="start" letter-spacing="-0.72" xml:space="preserve">Edit</text>
+<text x="117" y="436" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">load_book.py</text>
+</g>
+<g class="line1x10" opacity="1">
+<rect x="16" y="448" width="474" height="32" fill="#B73020" opacity=".09" rx="4"/>
+<text x="24" y="473" fill="#B73020" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="650" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">−</text>
+<text x="49" y="473" fill="#B73020" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">def find_author(name):</text>
+</g>
+<g class="line1x11" opacity="1">
+<rect x="16" y="485" width="474" height="32" fill="#086C46" opacity=".09" rx="4"/>
+<text x="24" y="510" fill="#086C46" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="650" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">+</text>
+<text x="49" y="510" fill="#086C46" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">def find_author(author: dict) …</text>
+</g>
+<g class="line1x12" opacity="1">
+<text x="24" y="547" fill="#1559A0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="650" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">$</text>
+<clipPath id="clip1x12"><rect class="type1x12" x="-405" y="521" width="454" height="34"/></clipPath>
+<g class="blink1x12" opacity="0">
+<rect class="type1x12" x="50" y="528" width="10" height="22" fill="#1559A0"/>
+</g>
+<g clip-path="url(#clip1x12)">
+<text x="49" y="547" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">pytest -q …</text>
+</g>
+</g>
+<g class="line1x13" opacity="1">
+<path d="M29 567v10h10" fill="none" stroke="#60606a" stroke-width="2"/>
+<text x="51" y="584" fill="#086C46" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="600" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">25 focused tests passed</text>
+</g>
+<g class="line1x14" opacity="1">
+<text x="24" y="621" fill="#1559A0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="650" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">$</text>
+<clipPath id="clip1x14"><rect class="type1x14" x="-405" y="595" width="454" height="34"/></clipPath>
+<g class="blink1x14" opacity="0">
+<rect class="type1x14" x="50" y="602" width="10" height="22" fill="#1559A0"/>
+</g>
+<g clip-path="url(#clip1x14)">
+<text x="49" y="621" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">make test</text>
+</g>
+</g>
+<g class="line1x15" opacity="1">
+<path d="M29 641v10h10" fill="none" stroke="#60606a" stroke-width="2"/>
+<text x="51" y="658" fill="#B73020" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="600" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">2 network errors</text>
+</g>
+<g class="line1x16" opacity="1">
+<text x="24" y="695" fill="#1559A0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="650" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">$</text>
+<clipPath id="clip1x16"><rect class="type1x16" x="-405" y="669" width="454" height="34"/></clipPath>
+<g class="blink1x16" opacity="0">
+<rect class="type1x16" x="50" y="676" width="10" height="22" fill="#1559A0"/>
+</g>
+<g clip-path="url(#clip1x16)">
+<text x="49" y="695" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">npm run test</text>
+</g>
+</g>
+<g class="line1x17" opacity="1">
+<text x="24" y="732" fill="#1559A0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="650" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">$</text>
+<clipPath id="clip1x17"><rect class="type1x17" x="-405" y="706" width="454" height="34"/></clipPath>
+<g class="blink1x17" opacity="0">
+<rect class="type1x17" x="50" y="713" width="10" height="22" fill="#1559A0"/>
+</g>
+<g clip-path="url(#clip1x17)">
+<text x="49" y="732" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">make test-i18n</text>
+</g>
+</g>
+<g class="line1x18" opacity="1">
+<path d="M29 752v10h10" fill="none" stroke="#60606a" stroke-width="2"/>
+<text x="51" y="769" fill="#086C46" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="600" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">JS and translations passed</text>
+</g>
+<g class="line1x19" opacity="1">
+<text x="24" y="806" fill="#1559A0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="650" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">$</text>
+<clipPath id="clip1x19"><rect class="type1x19" x="-405" y="780" width="454" height="34"/></clipPath>
+<g class="blink1x19" opacity="0">
+<rect class="type1x19" x="50" y="787" width="10" height="22" fill="#1559A0"/>
+</g>
+<g clip-path="url(#clip1x19)">
+<text x="49" y="806" fill="#09090b" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">git status --short</text>
+</g>
+</g>
+<g class="line1x20" opacity="1">
+<text x="48" y="843" fill="#60606a" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="22" font-weight="500" text-anchor="start" letter-spacing="-0.66" xml:space="preserve">M  …/load_book.py</text>
+</g>
+<g class="line1x21" opacity="1">
+<text x="22" y="880" fill="#4d7c0f" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">✓</text>
+<text x="51" y="880" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="24" font-weight="700" text-anchor="start" letter-spacing="-0.72" xml:space="preserve">Fix submitted</text>
+</g>
+<g class="line1x22" opacity="1">
+<text x="22" y="917" fill="#4d7c0f" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">✓</text>
+<text x="51" y="917" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="24" font-weight="700" text-anchor="start" letter-spacing="-0.72" xml:space="preserve">8/8 grading tests passed</text>
+</g>
+</g>
+</g>
+</g>
+<g class="bill1x0" opacity="0">
+<text x="23" y="422" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">1 call</text>
+<text x="486" y="422" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="end" letter-spacing="-0.78" xml:space="preserve">est. $0.03</text>
+</g>
+<g class="bill1x1" opacity="0">
+<text x="23" y="422" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">2 calls</text>
+<text x="486" y="422" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="end" letter-spacing="-0.78" xml:space="preserve">est. $0.04</text>
+</g>
+<g class="bill1x2" opacity="0">
+<text x="23" y="422" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">5 calls</text>
+<text x="486" y="422" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="end" letter-spacing="-0.78" xml:space="preserve">est. $0.14</text>
+</g>
+<g class="bill1x3" opacity="0">
+<text x="23" y="422" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">9 calls</text>
+<text x="486" y="422" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="end" letter-spacing="-0.78" xml:space="preserve">est. $0.26</text>
+</g>
+<g class="bill1x4" opacity="0">
+<text x="23" y="422" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">10 calls</text>
+<text x="486" y="422" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="end" letter-spacing="-0.78" xml:space="preserve">est. $0.33</text>
+</g>
+<g class="bill1x5" opacity="0">
+<text x="23" y="422" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">12 calls</text>
+<text x="486" y="422" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="end" letter-spacing="-0.78" xml:space="preserve">est. $0.38</text>
+</g>
+<g class="bill1x6" opacity="0">
+<text x="23" y="422" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">13 calls</text>
+<text x="486" y="422" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="end" letter-spacing="-0.78" xml:space="preserve">est. $0.41</text>
+</g>
+<g class="bill1x7" opacity="0">
+<text x="23" y="422" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">14 calls</text>
+<text x="486" y="422" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="end" letter-spacing="-0.78" xml:space="preserve">est. $0.42</text>
+</g>
+<g class="bill1x8" opacity="0">
+<text x="23" y="422" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">15 calls</text>
+<text x="486" y="422" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="end" letter-spacing="-0.78" xml:space="preserve">est. $0.45</text>
+</g>
+<g class="bill1x9" opacity="1">
+<text x="23" y="422" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">16 calls</text>
+<text x="486" y="422" fill="#4d7c0f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="end" letter-spacing="-0.78" xml:space="preserve">est. $0.46</text>
+</g>
+</g>
+<g class="cap0" opacity="0">
+<text x="540" y="579" fill="#3f3f46" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="31" font-weight="620" text-anchor="middle" letter-spacing="-0.93" xml:space="preserve">Same file. 320 lines vs 2 matching lines.</text>
+</g>
+<g class="cap1" opacity="0">
+<text x="540" y="579" fill="#3f3f46" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="31" font-weight="620" text-anchor="middle" letter-spacing="-0.93" xml:space="preserve">nonhuman starts editing while baseline reads more code.</text>
+</g>
+<g class="cap2" opacity="0">
+<text x="540" y="579" fill="#3f3f46" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="31" font-weight="620" text-anchor="middle" letter-spacing="-0.93" xml:space="preserve">Baseline adds regression tests before editing.</text>
+</g>
+<g class="cap3" opacity="0">
+<text x="540" y="579" fill="#3f3f46" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="31" font-weight="620" text-anchor="middle" letter-spacing="-0.93" xml:space="preserve">nonhuman stops at 16 calls. Baseline keeps testing.</text>
+</g>
+<g class="cap4" opacity="1">
+<text x="540" y="579" fill="#4d7c0f" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="31" font-weight="620" text-anchor="middle" letter-spacing="-0.93" xml:space="preserve">8/8 tests passed on both sides · 73.6% lower estimated cost</text>
+</g>
+</svg>

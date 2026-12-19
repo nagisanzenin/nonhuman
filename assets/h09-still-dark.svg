@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 608" width="1080" height="608" role="img">
+<title>Open Library h09 · two Codex sessions</title>
+<desc>Selected commands and edits from two runs. Baseline used 37 model calls, nonhuman used 16. Both passed all eight grading tests. Estimated costs were $1.75 and $0.46.</desc>
+
+<rect width="1080" height="608" rx="17" fill="#09090b"/>
+<text x="23" y="52" fill="#c8ff2e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="38" font-weight="700" text-anchor="start" letter-spacing="-1.14" xml:space="preserve">›</text>
+<text x="58" y="51" fill="#faf9f5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="31" font-weight="650" text-anchor="start" letter-spacing="-0.93" xml:space="preserve">Fix author matching in Open Library</text>
+<text x="1055" y="48" fill="#a1a1aa" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="24" font-weight="500" text-anchor="end" letter-spacing="-0.72" xml:space="preserve">h09</text>
+<g transform="translate(22 78)">
+<rect width="512" height="444" rx="15" fill="#111114" stroke="#27272a" stroke-width="2"/>
+<path d="M0 64H512" stroke="#27272a" stroke-width="2"/>
+<path d="M0 380H512" stroke="#27272a" stroke-width="2"/>
+<path d="M23 23l11 10-11 10m18 0h13" stroke="#faf9f5" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<text x="70" y="44" fill="#faf9f5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="31" font-weight="700" text-anchor="start" letter-spacing="-0.93" xml:space="preserve">baseline</text>
+<g class="donebaseline" opacity="1">
+<text x="486" y="41" fill="#faf9f5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="22" font-weight="650" text-anchor="end" letter-spacing="-0.66" xml:space="preserve">done</text>
+</g>
+<clipPath id="view0"><rect x="12" y="74" width="488" height="296"/></clipPath>
+<g clip-path="url(#view0)">
+<g class="trackbaseline" opacity="1">
+<g class="scroll0" transform="translate(0 -925)">
+<g class="line0x25" opacity="1">
+<text x="24" y="1028" fill="#91C5FF" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="650" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">$</text>
+<text x="49" y="1028" fill="#faf9f5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">python -m pytest . …</text>
+</g>
+<g class="line0x26" opacity="1">
+<path d="M29 1048v10h10" fill="none" stroke="#a1a1aa" stroke-width="2"/>
+<text x="51" y="1065" fill="#FFA28E" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="600" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">2 network errors</text>
+</g>
+<g class="line0x27" opacity="1">
+<circle cx="29" cy="1094" r="6" fill="#faf9f5"/>
+<text x="48" y="1102" fill="#faf9f5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="24" font-weight="700" text-anchor="start" letter-spacing="-0.72" xml:space="preserve">Run</text>
+<text x="103" y="1102" fill="#faf9f5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">Offline tests</text>
+</g>
+<g class="line0x28" opacity="1">
+<text x="24" y="1139" fill="#91C5FF" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="650" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">$</text>
+<text x="49" y="1139" fill="#faf9f5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">python -m pytest . --ignore=…</text>
+</g>
+<g class="line0x29" opacity="1">
+<path d="M29 1159v10h10" fill="none" stroke="#a1a1aa" stroke-width="2"/>
+<text x="51" y="1176" fill="#6CE4AC" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="600" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">1,868 passed offline</text>
+</g>
+<g class="line0x30" opacity="1">
+<text x="24" y="1213" fill="#91C5FF" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="650" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">$</text>
+<text x="49" y="1213" fill="#faf9f5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">git diff --check</text>
+</g>
+<g class="line0x31" opacity="1">
+<text x="22" y="1250" fill="#faf9f5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">✓</text>
+<text x="51" y="1250" fill="#faf9f5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="24" font-weight="700" text-anchor="start" letter-spacing="-0.72" xml:space="preserve">Fix submitted</text>
+</g>
+<g class="line0x32" opacity="1">
+<text x="22" y="1287" fill="#faf9f5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">✓</text>
+<text x="51" y="1287" fill="#faf9f5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="24" font-weight="700" text-anchor="start" letter-spacing="-0.72" xml:space="preserve">8/8 grading tests passed</text>
+</g>
+</g>
+</g>
+</g>
+<g class="bill0x15" opacity="1">
+<text x="23" y="422" fill="#faf9f5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">37 calls</text>
+<text x="486" y="422" fill="#faf9f5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="end" letter-spacing="-0.78" xml:space="preserve">est. $1.75</text>
+</g>
+</g>
+<g transform="translate(546 78)">
+<rect width="512" height="444" rx="15" fill="#111114" stroke="#27272a" stroke-width="2"/>
+<path d="M0 64H512" stroke="#27272a" stroke-width="2"/>
+<path d="M0 380H512" stroke="#27272a" stroke-width="2"/>
+<path d="M23 23l11 10-11 10m18 0h13" stroke="#c8ff2e" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<text x="70" y="44" fill="#c8ff2e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="31" font-weight="700" text-anchor="start" letter-spacing="-0.93" xml:space="preserve">nonhuman</text>
+<g class="donenonhuman" opacity="1">
+<text x="486" y="41" fill="#c8ff2e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="22" font-weight="650" text-anchor="end" letter-spacing="-0.66" xml:space="preserve">done</text>
+</g>
+<clipPath id="view1"><rect x="12" y="74" width="488" height="296"/></clipPath>
+<g clip-path="url(#view1)">
+<g class="tracknonhuman" opacity="1">
+<g class="scroll1" transform="translate(0 -555)">
+<g class="line1x15" opacity="1">
+<path d="M29 641v10h10" fill="none" stroke="#a1a1aa" stroke-width="2"/>
+<text x="51" y="658" fill="#FFA28E" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="600" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">2 network errors</text>
+</g>
+<g class="line1x16" opacity="1">
+<text x="24" y="695" fill="#91C5FF" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="650" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">$</text>
+<text x="49" y="695" fill="#faf9f5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">npm run test</text>
+</g>
+<g class="line1x17" opacity="1">
+<text x="24" y="732" fill="#91C5FF" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="650" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">$</text>
+<text x="49" y="732" fill="#faf9f5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">make test-i18n</text>
+</g>
+<g class="line1x18" opacity="1">
+<path d="M29 752v10h10" fill="none" stroke="#a1a1aa" stroke-width="2"/>
+<text x="51" y="769" fill="#6CE4AC" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="600" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">JS and translations passed</text>
+</g>
+<g class="line1x19" opacity="1">
+<text x="24" y="806" fill="#91C5FF" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="650" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">$</text>
+<text x="49" y="806" fill="#faf9f5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="23" font-weight="500" text-anchor="start" letter-spacing="-0.69" xml:space="preserve">git status --short</text>
+</g>
+<g class="line1x20" opacity="1">
+<text x="48" y="843" fill="#a1a1aa" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="22" font-weight="500" text-anchor="start" letter-spacing="-0.66" xml:space="preserve">M  …/load_book.py</text>
+</g>
+<g class="line1x21" opacity="1">
+<text x="22" y="880" fill="#c8ff2e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">✓</text>
+<text x="51" y="880" fill="#c8ff2e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="24" font-weight="700" text-anchor="start" letter-spacing="-0.72" xml:space="preserve">Fix submitted</text>
+</g>
+<g class="line1x22" opacity="1">
+<text x="22" y="917" fill="#c8ff2e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">✓</text>
+<text x="51" y="917" fill="#c8ff2e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="24" font-weight="700" text-anchor="start" letter-spacing="-0.72" xml:space="preserve">8/8 grading tests passed</text>
+</g>
+</g>
+</g>
+</g>
+<g class="bill1x9" opacity="1">
+<text x="23" y="422" fill="#c8ff2e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="start" letter-spacing="-0.78" xml:space="preserve">16 calls</text>
+<text x="486" y="422" fill="#c8ff2e" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="26" font-weight="650" text-anchor="end" letter-spacing="-0.78" xml:space="preserve">est. $0.46</text>
+</g>
+</g>
+<g class="cap4" opacity="1">
+<text x="540" y="579" fill="#c8ff2e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="31" font-weight="620" text-anchor="middle" letter-spacing="-0.93" xml:space="preserve">8/8 tests passed on both sides · 73.6% lower estimated cost</text>
+</g>
+</svg>

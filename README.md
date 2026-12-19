@@ -137,6 +137,21 @@ With nonhuman, **76 of 80** model–task pairs cost less than the baseline. The 
 
 **Limits.** These tasks come from just three repositories (Ansible, Open Library and qutebrowser). One run per condition cannot measure run-to-run variation or establish that small differences in solve rate will persist. Only the [Opus evaluation](results/real/PREREG.md) was pre-registered.
 
+### The largest relative cost drop in 80 matched pairs
+
+We chose Open Library h09 because it had the largest observed saving. For the same author-matching task, GPT-6.3 Astra High passed **8/8 grading tests** both times. Estimated API cost fell **73.6%** on this task and **42%** across all 16 Astra tasks.
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/h09-still-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/h09-still-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h09-replay-dark.svg">
+  <img src="assets/h09-replay-light.svg" alt="Open Library h09. A file lookup returned 320 lines with head and 2 with grep. Baseline used 37 calls ($1.75 estimated), nonhuman used 16 ($0.46). Both passed 8 evaluator tests." width="100%">
+</picture>
+
+The two terminals show selected commands, edits and test results, aligned by model call. Playback speed is illustrative. Both runs hit two network errors in the full suite. Only the baseline reran it offline with the two affected modules excluded.
+
+[Run details](results/real_gpt_astra/RESULT.md) · [Token log](results/real_gpt_astra/billed_calls.csv) · [Grades](results/real_gpt_astra/grades_astra.jsonl)
+
 ## Verify the results
 
 From the repository root, recompute the Opus results from the published token counts and grades using Python’s standard library.

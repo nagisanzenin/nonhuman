@@ -60,6 +60,14 @@ Show both benchmark figures inline, with cost by model followed by cost by task.
 
 State the sample size, comparison and limits near the chart. Only the Opus protocol was pre-registered. Keep retired synthetic results and security claims out of the README. Link to the [verification commands](BENCHMARKS.md) and [cost model](COST.md) for details.
 
+## Terminal replay
+
+The Open Library h09 example follows the full benchmark distribution. Keep the selection rule, the 16-task aggregate and the difference in offline testing visible. Passing the same evaluator tests establishes parity on those tests only.
+
+Keep the two terminals visible throughout. The first comparison counts lines from one file within a larger shell batch. Commands, diffs and output are shortened excerpts from the local Codex h09 logs. Action labels summarize the work. Play them in model-call order with deliberate pauses for reading. Only show costs at logged milestones, using cumulative token counts and the benchmark rates. The evaluator result is separate from the agent’s own tests. Use the static final frames first in the README `<picture>` for reduced motion. Keep the final frame visible when CSS animation is disabled. Use script-free SVG with no external dependencies.
+
+Run `python3 scripts/terminal_replay.py` to regenerate both themes and `python3 scripts/terminal_replay.py --check` to verify them. The generator checks the case selection, prompt hashes, grades, and token totals against the published results. Recheck any change to shell excerpts against the source logs.
+
 ## Maintenance for agents
 
 | Change | Edit |
