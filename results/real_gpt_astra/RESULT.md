@@ -1,9 +1,6 @@
 # GPT-6.3 Astra High on the 16 held-out SWE-Bench Pro tasks
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../../assets/card-astra-dark.svg">
-  <img alt="GPT-6.3 Astra High Benchmark · Cost relative to no skill on 16 tasks" src="../../assets/card-astra-light.svg" width="552">
-</picture>
+<img alt="GPT-6.3 Astra High Benchmark · Cost relative to no skill on 16 tasks" src="../../assets/card-astra-dark.svg" width="552">
 
 Fifth model (`gpt-6.3-astra`, `reasoning_effort = high`), third harness (Codex CLI `0.178.0-alpha.5`), same 16 held-out Python tasks (`h01`–`h16`), same `nonhuman` v1.2 rules (`rules/AGENTS.md`, `sha256 0d1915ea…0471`), same Ponytail comparator (`sha256 44ea9e95…2ab1`), same local patched SWE-Bench Pro evaluator. Not pre-registered; this is a cross-model and cross-harness generalisation check.
 

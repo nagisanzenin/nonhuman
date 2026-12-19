@@ -1,6 +1,6 @@
 # nonhuman design guidelines
 
-Start with the dark version. Ship the same information in light mode. The cover establishes the identity, and the figures explain the evidence.
+Use dark artwork throughout the README, docs and benchmark reports, even on a light GitHub page. The graphite backgrounds and Volt accents tie the cards, terminal replay and charts to the cover. Keep light SVGs available for reuse elsewhere.
 
 ## Identity and cover
 
@@ -31,10 +31,7 @@ Use Volt on dark surfaces and Moss on light surfaces. Keep the accent sparse. Us
 
 ## Hero cards
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/card-opus-dark.svg">
-  <img src="../assets/card-opus-light.svg" alt="Example Opus cost card with a 1× reference and one dot per task" width="552">
-</picture>
+<img src="../assets/card-opus-dark.svg" alt="Example Opus cost card with a 1× reference and one dot per task" width="552">
 
 - Keep the headline on the left and the plot on the right. Show resolved tasks and mean calls per run underneath. The arrow runs from no skill to nonhuman.
 - The dashed horizontal line is **1×**, the cost of the same task without a skill. Each stem ends at a single observed cost ratio. Place savings below the line in Volt or Moss and equal or higher costs on or above it in the primary ink.
@@ -64,7 +61,7 @@ State the sample size, comparison and limits near the chart. Only the Opus proto
 
 Place the Open Library h09 replay immediately after the five model cards and their reading guide, before Install. Keep the selection rule, the 16-task aggregate and the difference in offline testing visible. Passing the same evaluator tests establishes parity on those tests only.
 
-Keep the two terminals visible throughout. The first comparison counts lines from one file within a larger shell batch. Commands, diffs and output are shortened excerpts from the local Codex h09 logs. Action labels summarize the work. Play them in model-call order with deliberate pauses for reading. Give each terminal its own progress bar. Divide its current call number by that run’s final call count and hold the completed bar full while the other side continues. The bars measure position in the recorded runs. They cannot predict duration or how much work remains on a live task. Show the estimated cost at each call, using cumulative token counts and the benchmark rates. The evaluator result is separate from the agent’s own tests. Use the static final frames first in the README `<picture>` for reduced motion. Keep the final frame visible when CSS animation is disabled. Use script-free SVG with no external dependencies.
+Keep the two terminals visible throughout. The first comparison counts lines from one file within a larger shell batch. Commands, diffs and output are shortened excerpts from the local Codex h09 logs. Action labels summarize the work. Play them in model-call order with deliberate pauses for reading. Give each terminal its own progress bar. Divide its current call number by that run’s final call count and hold the completed bar full while the other side continues. The bars measure position in the recorded runs. They cannot predict duration or how much work remains on a live task. Show the estimated cost at each call, using cumulative token counts and the benchmark rates. The evaluator result is separate from the agent’s own tests. For reduced motion, put the dark final frame first in the README `<picture>` and use the dark animation as the fallback. Keep the final frame visible when CSS animation is disabled. Use script-free SVG with no external dependencies.
 
 Run `python3 scripts/terminal_replay.py` to regenerate both themes and `python3 scripts/terminal_replay.py --check` to verify them. The generator checks the case selection, prompt hashes, grades, and token totals against the published results. Recheck any change to shell excerpts against the source logs.
 
@@ -86,4 +83,4 @@ python3 scripts/charts.py --check
 
 The first command writes the SVGs. The second checks the expected files without writing. Keep text, dots, intervals and axes as SVG elements. Make durable edits in Python because rebuilding replaces manual edits to chart SVGs. Use the same card files in reports. Older PNG exports and their standalone renderers remain available for historical use.
 
-Before submitting, compare the dark and light SVGs at README width, verify that labels fit and points stay in range, and check the percentages against the published data. Update prose and alt text when results change. Commit the source and both themes together. Use a GitHub `<picture>` with a dark source and light fallback. No image model, browser or external font is needed to rebuild the charts.
+Before submitting, compare the dark and light SVGs at README width, verify that labels fit and points stay in range, and check the percentages against the published data. Update prose and alt text when results change. Commit the source and both themes together. Embed `*-dark.svg` directly with `<img>` and descriptive alt text. Reserve `<picture>` for reduced motion. Check the dark artwork on both white and dark GitHub backgrounds. No image model, browser or external font is needed to rebuild the charts.

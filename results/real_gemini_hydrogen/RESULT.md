@@ -1,9 +1,6 @@
 # Gemini 4 Hydrogen XHigh on the 16 held-out SWE-Bench Pro tasks
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../../assets/card-hydrogen-dark.svg">
-  <img alt="Gemini 4 Hydrogen XHigh Benchmark · Cost relative to no skill on 16 tasks" src="../../assets/card-hydrogen-light.svg" width="552">
-</picture>
+<img alt="Gemini 4 Hydrogen XHigh Benchmark · Cost relative to no skill on 16 tasks" src="../../assets/card-hydrogen-dark.svg" width="552">
 
 Fourth model (`gemini-4-hydrogen-xhigh`), second harness (Antigravity CLI `1.5.30`), same 16 held-out tasks (`h01`–`h16`), same `nonhuman` v1.2.0 skill text, same Ponytail comparator (`sha256 3868c7aa…f379`), same official SWE-Bench Pro evaluator. Not pre-registered; this is a cross-tier generalisation check comparing Google's fast-tier reasoning model against flagship Gemini 4 Neon XHigh on the identical harness and task split.
 
