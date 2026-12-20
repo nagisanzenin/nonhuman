@@ -150,4 +150,8 @@ python3 scripts/verify.py --tasks
 
 [Check all five models](docs/BENCHMARKS.md) · [Run the benchmark](bench/real/README.md) · [Contribute results](CONTRIBUTING.md) · [Request a model](https://github.com/nagisanzenin/nonhuman/issues/new?template=request_benchmark.yml)
 
-[MIT license](LICENSE) · [Design guidelines](docs/BRAND.md)
+[MITNC-1.0](LICENSE) · [Design guidelines](docs/BRAND.md)
+
+### License scope
+
+[MITNC-1.0](LICENSE) applies to work owned by nagisanzenin. Other contributors retain their existing terms. See [third-party notices](THIRD-PARTY-NOTICES.md).
