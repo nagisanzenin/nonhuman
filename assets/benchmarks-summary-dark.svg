@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="688" viewBox="0 0 1120 688" role="img" aria-label="Billed cost by model">
-<title>Billed cost by model</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="762" viewBox="0 0 1120 762" role="img" aria-label="Token cost by model">
+<title>Token cost by model</title>
 <desc>The dashed line marks the no-skill cost. Points show total cost ratios.</desc>
-<rect width="1120" height="688" fill="#09090b"/>
+<rect width="1120" height="762" fill="#09090b"/>
 <circle cx="42.00" cy="28.00" r="3" fill="#c8ff2e"/>
 <circle cx="37.40" cy="35.20" r="3" fill="#c8ff2e"/>
 <circle cx="46.60" cy="35.20" r="3" fill="#c8ff2e"/>
 <text x="64.00" y="38" text-anchor="start" font-family="Menlo,Consolas,monospace" font-size="14" font-weight="500" letter-spacing="1" fill="#d4d4d8">SWE-BENCH PRO   /   HARD</text>
 <text x="1084.00" y="38" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="14" font-weight="500" letter-spacing="0.7" fill="#a1a1aa">FIG.  01</text>
 <line x1="36.00" y1="60.00" x2="1084.00" y2="60.00" stroke="#27272a" stroke-width="1"/>
-<text x="35.00" y="112" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="36" font-weight="700" letter-spacing="-1.4" fill="#faf9f5">Billed cost by model</text>
-<text x="36.00" y="145" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#a1a1aa">16 held-out tasks   ·   1 run per task and condition   ·   240 runs</text>
+<text x="35.00" y="112" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="36" font-weight="700" letter-spacing="-1.4" fill="#faf9f5">Token cost by model</text>
+<text x="36.00" y="145" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#a1a1aa">16 held-out tasks   ·   1 run per task and condition   ·   288 runs</text>
 <circle cx="842.00" cy="105.00" r="6.5" fill="#c8ff2e"/>
 <text x="860.00" y="111" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" letter-spacing="0" fill="#faf9f5">nonhuman v1.2</text>
 <rect x="837.50" y="132.50" width="9.0" height="9.0" fill="#09090b" stroke="#f97316" stroke-width="1.8"/>
@@ -25,22 +25,23 @@
 <line x1="36.00" y1="438.00" x2="1084.00" y2="438.00" stroke="#27272a" stroke-width="1"/>
 <line x1="36.00" y1="512.00" x2="1084.00" y2="512.00" stroke="#27272a" stroke-width="1"/>
 <line x1="36.00" y1="586.00" x2="1084.00" y2="586.00" stroke="#27272a" stroke-width="1"/>
-<line x1="330.00" y1="216.00" x2="330.00" y2="586.00" stroke="#27272a" stroke-width="1"/>
-<text x="330.00" y="611" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="15" font-weight="500" letter-spacing="0" fill="#a1a1aa">0.4×</text>
-<line x1="392.20" y1="216.00" x2="392.20" y2="586.00" stroke="#27272a" stroke-width="1"/>
-<text x="392.20" y="611" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="15" font-weight="500" letter-spacing="0" fill="#a1a1aa">0.5×</text>
-<line x1="454.40" y1="216.00" x2="454.40" y2="586.00" stroke="#27272a" stroke-width="1"/>
-<text x="454.40" y="611" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="15" font-weight="500" letter-spacing="0" fill="#a1a1aa">0.6×</text>
-<line x1="516.60" y1="216.00" x2="516.60" y2="586.00" stroke="#27272a" stroke-width="1"/>
-<text x="516.60" y="611" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="15" font-weight="500" letter-spacing="0" fill="#a1a1aa">0.7×</text>
-<line x1="578.80" y1="216.00" x2="578.80" y2="586.00" stroke="#27272a" stroke-width="1"/>
-<text x="578.80" y="611" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="15" font-weight="500" letter-spacing="0" fill="#a1a1aa">0.8×</text>
-<line x1="641.00" y1="216.00" x2="641.00" y2="586.00" stroke="#27272a" stroke-width="1"/>
-<text x="641.00" y="611" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="15" font-weight="500" letter-spacing="0" fill="#a1a1aa">0.9×</text>
-<line x1="703.20" y1="216.00" x2="703.20" y2="586.00" stroke="#a1a1aa" stroke-width="1.6" stroke-dasharray="5 4"/>
-<text x="703.20" y="611" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="15" font-weight="500" letter-spacing="0" fill="#faf9f5">1.0×</text>
-<line x1="765.40" y1="216.00" x2="765.40" y2="586.00" stroke="#27272a" stroke-width="1"/>
-<text x="765.40" y="611" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="15" font-weight="500" letter-spacing="0" fill="#a1a1aa">1.1×</text>
+<line x1="36.00" y1="660.00" x2="1084.00" y2="660.00" stroke="#27272a" stroke-width="1"/>
+<line x1="330.00" y1="216.00" x2="330.00" y2="660.00" stroke="#27272a" stroke-width="1"/>
+<text x="330.00" y="685" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="15" font-weight="500" letter-spacing="0" fill="#a1a1aa">0.4×</text>
+<line x1="392.20" y1="216.00" x2="392.20" y2="660.00" stroke="#27272a" stroke-width="1"/>
+<text x="392.20" y="685" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="15" font-weight="500" letter-spacing="0" fill="#a1a1aa">0.5×</text>
+<line x1="454.40" y1="216.00" x2="454.40" y2="660.00" stroke="#27272a" stroke-width="1"/>
+<text x="454.40" y="685" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="15" font-weight="500" letter-spacing="0" fill="#a1a1aa">0.6×</text>
+<line x1="516.60" y1="216.00" x2="516.60" y2="660.00" stroke="#27272a" stroke-width="1"/>
+<text x="516.60" y="685" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="15" font-weight="500" letter-spacing="0" fill="#a1a1aa">0.7×</text>
+<line x1="578.80" y1="216.00" x2="578.80" y2="660.00" stroke="#27272a" stroke-width="1"/>
+<text x="578.80" y="685" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="15" font-weight="500" letter-spacing="0" fill="#a1a1aa">0.8×</text>
+<line x1="641.00" y1="216.00" x2="641.00" y2="660.00" stroke="#27272a" stroke-width="1"/>
+<text x="641.00" y="685" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="15" font-weight="500" letter-spacing="0" fill="#a1a1aa">0.9×</text>
+<line x1="703.20" y1="216.00" x2="703.20" y2="660.00" stroke="#a1a1aa" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="703.20" y="685" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="15" font-weight="500" letter-spacing="0" fill="#faf9f5">1.0×</text>
+<line x1="765.40" y1="216.00" x2="765.40" y2="660.00" stroke="#27272a" stroke-width="1"/>
+<text x="765.40" y="685" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="15" font-weight="500" letter-spacing="0" fill="#a1a1aa">1.1×</text>
 <text x="36.00" y="250" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="19" font-weight="600" letter-spacing="-0.45" fill="#faf9f5">Claude Opus 5.5</text>
 <text x="36.00" y="273" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#a1a1aa">Claude Code</text>
 <line x1="552.91" y1="242.00" x2="628.47" y2="242.00" stroke="#c8ff2e" stroke-width="2.3"/>
@@ -89,21 +90,33 @@
 <rect x="540.79" y="481.50" width="9.0" height="9.0" fill="#09090b" stroke="#f97316" stroke-width="1.8"/>
 <text x="892.00" y="483" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="25" font-weight="700" letter-spacing="-1" fill="#c8ff2e">−30%</text>
 <text x="1084.00" y="481" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="18" font-weight="500" letter-spacing="-0.35" fill="#faf9f5">12/16 → 13/16</text>
-<text x="36.00" y="546" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="19" font-weight="600" letter-spacing="-0.45" fill="#faf9f5">GPT-6.3 Astra High</text>
-<text x="36.00" y="569" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#a1a1aa">Codex CLI</text>
-<line x1="386.87" y1="538.00" x2="504.66" y2="538.00" stroke="#c8ff2e" stroke-width="2.3"/>
-<line x1="386.87" y1="533.00" x2="386.87" y2="543.00" stroke="#c8ff2e" stroke-width="1.8"/>
-<line x1="504.66" y1="533.00" x2="504.66" y2="543.00" stroke="#c8ff2e" stroke-width="1.8"/>
-<circle cx="442.01" cy="538.00" r="6.5" fill="#c8ff2e"/>
-<line x1="636.92" y1="560.00" x2="746.02" y2="560.00" stroke="#f97316" stroke-width="1.8"/>
-<line x1="636.92" y1="555.00" x2="636.92" y2="565.00" stroke="#f97316" stroke-width="1.8"/>
-<line x1="746.02" y1="555.00" x2="746.02" y2="565.00" stroke="#f97316" stroke-width="1.8"/>
-<rect x="679.74" y="555.50" width="9.0" height="9.0" fill="#09090b" stroke="#f97316" stroke-width="1.8"/>
-<text x="892.00" y="557" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="25" font-weight="700" letter-spacing="-1" fill="#c8ff2e">−42%</text>
-<text x="1084.00" y="555" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="18" font-weight="500" letter-spacing="-0.35" fill="#faf9f5">14/16 → 15/16</text>
-<line x1="36.00" y1="653.00" x2="60.00" y2="653.00" stroke="#d4d4d8" stroke-width="1.5"/>
-<line x1="36.00" y1="648.00" x2="36.00" y2="658.00" stroke="#d4d4d8" stroke-width="1.5"/>
-<line x1="60.00" y1="648.00" x2="60.00" y2="658.00" stroke="#d4d4d8" stroke-width="1.5"/>
-<text x="72.00" y="658" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" letter-spacing="0" fill="#d4d4d8">95% CI from 10,000 paired bootstrap samples.</text>
-<text x="1084.00" y="658" text-anchor="end" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" letter-spacing="0" fill="#a1a1aa">Change and resolved counts compare nonhuman with no skill.</text>
+<text x="36.00" y="546" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="19" font-weight="600" letter-spacing="-0.45" fill="#faf9f5">Gemini Helium XHigh</text>
+<text x="36.00" y="569" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#a1a1aa">Antigravity CLI (community)</text>
+<line x1="450.10" y1="538.00" x2="517.20" y2="538.00" stroke="#c8ff2e" stroke-width="2.3"/>
+<line x1="450.10" y1="533.00" x2="450.10" y2="543.00" stroke="#c8ff2e" stroke-width="1.8"/>
+<line x1="517.20" y1="533.00" x2="517.20" y2="543.00" stroke="#c8ff2e" stroke-width="1.8"/>
+<circle cx="484.19" cy="538.00" r="6.5" fill="#c8ff2e"/>
+<line x1="523.97" y1="560.00" x2="597.22" y2="560.00" stroke="#f97316" stroke-width="1.8"/>
+<line x1="523.97" y1="555.00" x2="523.97" y2="565.00" stroke="#f97316" stroke-width="1.8"/>
+<line x1="597.22" y1="555.00" x2="597.22" y2="565.00" stroke="#f97316" stroke-width="1.8"/>
+<rect x="553.98" y="555.50" width="9.0" height="9.0" fill="#09090b" stroke="#f97316" stroke-width="1.8"/>
+<text x="892.00" y="557" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="25" font-weight="700" letter-spacing="-1" fill="#c8ff2e">−35%</text>
+<text x="1084.00" y="555" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="18" font-weight="500" letter-spacing="-0.35" fill="#faf9f5">15/16 → 16/16</text>
+<text x="36.00" y="620" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="19" font-weight="600" letter-spacing="-0.45" fill="#faf9f5">GPT-6.3 Astra High</text>
+<text x="36.00" y="643" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#a1a1aa">Codex CLI</text>
+<line x1="386.87" y1="612.00" x2="504.66" y2="612.00" stroke="#c8ff2e" stroke-width="2.3"/>
+<line x1="386.87" y1="607.00" x2="386.87" y2="617.00" stroke="#c8ff2e" stroke-width="1.8"/>
+<line x1="504.66" y1="607.00" x2="504.66" y2="617.00" stroke="#c8ff2e" stroke-width="1.8"/>
+<circle cx="442.01" cy="612.00" r="6.5" fill="#c8ff2e"/>
+<line x1="636.92" y1="634.00" x2="746.02" y2="634.00" stroke="#f97316" stroke-width="1.8"/>
+<line x1="636.92" y1="629.00" x2="636.92" y2="639.00" stroke="#f97316" stroke-width="1.8"/>
+<line x1="746.02" y1="629.00" x2="746.02" y2="639.00" stroke="#f97316" stroke-width="1.8"/>
+<rect x="679.74" y="629.50" width="9.0" height="9.0" fill="#09090b" stroke="#f97316" stroke-width="1.8"/>
+<text x="892.00" y="631" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="25" font-weight="700" letter-spacing="-1" fill="#c8ff2e">−42%</text>
+<text x="1084.00" y="629" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="18" font-weight="500" letter-spacing="-0.35" fill="#faf9f5">14/16 → 15/16</text>
+<line x1="36.00" y1="727.00" x2="60.00" y2="727.00" stroke="#d4d4d8" stroke-width="1.5"/>
+<line x1="36.00" y1="722.00" x2="36.00" y2="732.00" stroke="#d4d4d8" stroke-width="1.5"/>
+<line x1="60.00" y1="722.00" x2="60.00" y2="732.00" stroke="#d4d4d8" stroke-width="1.5"/>
+<text x="72.00" y="732" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" letter-spacing="0" fill="#d4d4d8">95% CI from 10,000 paired bootstrap samples.</text>
+<text x="1084.00" y="732" text-anchor="end" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" letter-spacing="0" fill="#a1a1aa">Change and resolved counts compare nonhuman with no skill.</text>
 </svg>

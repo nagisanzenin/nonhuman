@@ -6,6 +6,7 @@ Reads:
   - results/real_gemini_neon/     (Gemini 4 Neon XHigh, Antigravity CLI, generalisation)
   - results/real_gemini_hydrogen/ (Gemini 4 Hydrogen XHigh, Antigravity CLI, cross-tier)
   - results/real_deepseek_1214/   (DeepSeek V4.1 Flash-1214, Claude Code, generalisation)
+  - results/community/gemini-helium-xhigh__antigravity/ (community, estimated pricing)
   - results/real_gpt_astra/       (GPT-6.3 Astra High, Codex CLI, cross-harness)
 Palette: nonhuman brand system (Ink / Bone / Volt Dark / Moss Light / high-contrast Orange comparator / model accents).
 """
@@ -141,6 +142,7 @@ OPUS = load_dataset("real", "grades_heldout.jsonl", cw_w=1.25, cr_w=0.05, out_w=
 NEON = load_dataset("real_gemini_neon", "grades_neon.jsonl", cw_w=1.0, cr_w=0.05, out_w=5.0, has_cw=False, usd_per_1m=3.0)
 HYDRO = load_dataset("real_gemini_hydrogen", "grades_hydrogen.jsonl", cw_w=1.0, cr_w=0.05, out_w=5.0, has_cw=False, usd_per_1m=1.5)
 DS1214 = load_dataset("real_deepseek_1214", "grades_ds_1214.jsonl", cw_w=1.0, cr_w=0.02, out_w=4.0, has_cw=False, usd_per_1m=0.30)
+HELIUM = load_dataset("community/gemini-helium-xhigh__antigravity", "grades.jsonl", cw_w=1.0, has_cw=False, usd_per_1m=1.5)
 ASTRA = load_dataset("real_gpt_astra", "grades_astra.jsonl", cw_w=1.25, cr_w=0.05, out_w=5.0, has_cw=False, usd_per_1m=8.0)
 
 
@@ -175,6 +177,7 @@ def hero_specs(T):
         ("neon", "Gemini 4 Neon XHigh", "Antigravity CLI · generalisation", NEON, T["model_neon"]),
         ("hydrogen", "Gemini 4 Hydrogen XHigh", "Antigravity CLI · cross-tier", HYDRO, T["model_hydro"]),
         ("deepseek", "DeepSeek V4.1 Flash-1214", "Claude Code · generalisation", DS1214, T["model_ds"]),
+        ("helium", "Gemini Helium XHigh", "Antigravity CLI (community)", HELIUM, T["brand"]),
         ("astra", "GPT-6.3 Astra High", "Codex CLI · cross-harness", ASTRA, T["model_astra"]),
     ]
 

@@ -346,7 +346,93 @@
 <text x="229.00" y="222" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" letter-spacing="0" fill="#60606a">Calls per run</text>
 <text x="526.00" y="222" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="600" letter-spacing="0" fill="#09090b">32.6 → 24.7</text>
 </g>
-<g transform="translate(0 516)"><title>GPT-6.3 Astra High · −42% billed cost vs. no skill</title>
+<g transform="translate(0 516)"><title>Gemini Helium XHigh · −35% estimated cost vs. no skill</title>
+<rect x=".5" y=".5" width="551" height="241" rx="10" fill="#faf9f5" stroke="#e4e4e7"/>
+<circle cx="34.00" cy="30.00" r="3" fill="#4d7c0f"/>
+<circle cx="29.40" cy="37.20" r="3" fill="#4d7c0f"/>
+<circle cx="38.60" cy="37.20" r="3" fill="#4d7c0f"/>
+<line x1="26.00" y1="61.00" x2="526.00" y2="61.00" stroke="#e4e4e7" stroke-width="1"/>
+<line x1="26.00" y1="188.00" x2="526.00" y2="188.00" stroke="#e4e4e7" stroke-width="1"/>
+<text x="54.00" y="41" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="-0.55" fill="#09090b">Gemini Helium XHigh</text>
+<text x="526.00" y="40" text-anchor="end" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" letter-spacing="0" fill="#60606a">Antigravity CLI (community)</text>
+<text x="22.00" y="134" text-anchor="start" font-family="Menlo,Consolas,monospace" font-size="54" font-weight="700" letter-spacing="-2.4" fill="#4d7c0f">−35%</text>
+<text x="26.00" y="164" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" letter-spacing="0" fill="#3f3f46">Est. cost vs. no skill</text>
+<g class="task-costs">
+<line x1="340.50" y1="76.00" x2="340.50" y2="149.00" stroke="#e4e4e7" stroke-width="1"/>
+<line x1="442.50" y1="76.00" x2="442.50" y2="149.00" stroke="#e4e4e7" stroke-width="1"/>
+<line x1="240.00" y1="94.00" x2="509.00" y2="94.00" stroke="#60606a" stroke-width="1.3" stroke-dasharray="4 3"/>
+<g data-task="h01" data-ratio="0.730099"><title>h01 · 0.730×</title>
+<line x1="247.00" y1="94.00" x2="247.00" y2="114.24" stroke="#60606a" stroke-width="1.5"/>
+<circle cx="247.00" cy="114.24" r="4.6" fill="#4d7c0f"/>
+</g>
+<g data-task="h02" data-ratio="0.622826"><title>h02 · 0.623×</title>
+<line x1="264.00" y1="94.00" x2="264.00" y2="122.29" stroke="#60606a" stroke-width="1.5"/>
+<circle cx="264.00" cy="122.29" r="4.6" fill="#4d7c0f"/>
+</g>
+<g data-task="h03" data-ratio="0.576251"><title>h03 · 0.576×</title>
+<line x1="281.00" y1="94.00" x2="281.00" y2="125.78" stroke="#60606a" stroke-width="1.5"/>
+<circle cx="281.00" cy="125.78" r="4.6" fill="#4d7c0f"/>
+</g>
+<g data-task="h04" data-ratio="0.828148"><title>h04 · 0.828×</title>
+<line x1="298.00" y1="94.00" x2="298.00" y2="106.89" stroke="#60606a" stroke-width="1.5"/>
+<circle cx="298.00" cy="106.89" r="4.6" fill="#4d7c0f"/>
+</g>
+<g data-task="h05" data-ratio="0.638340"><title>h05 · 0.638×</title>
+<line x1="315.00" y1="94.00" x2="315.00" y2="121.12" stroke="#60606a" stroke-width="1.5"/>
+<circle cx="315.00" cy="121.12" r="4.6" fill="#4d7c0f"/>
+</g>
+<g data-task="h06" data-ratio="0.543056"><title>h06 · 0.543×</title>
+<line x1="332.00" y1="94.00" x2="332.00" y2="128.27" stroke="#60606a" stroke-width="1.5"/>
+<circle cx="332.00" cy="128.27" r="4.6" fill="#4d7c0f"/>
+</g>
+<g data-task="h07" data-ratio="0.600728"><title>h07 · 0.601×</title>
+<line x1="349.00" y1="94.00" x2="349.00" y2="123.95" stroke="#60606a" stroke-width="1.5"/>
+<circle cx="349.00" cy="123.95" r="4.6" fill="#4d7c0f"/>
+</g>
+<g data-task="h08" data-ratio="0.580411"><title>h08 · 0.580×</title>
+<line x1="366.00" y1="94.00" x2="366.00" y2="125.47" stroke="#60606a" stroke-width="1.5"/>
+<circle cx="366.00" cy="125.47" r="4.6" fill="#4d7c0f"/>
+</g>
+<g data-task="h09" data-ratio="0.712563"><title>h09 · 0.713×</title>
+<line x1="383.00" y1="94.00" x2="383.00" y2="115.56" stroke="#60606a" stroke-width="1.5"/>
+<circle cx="383.00" cy="115.56" r="4.6" fill="#4d7c0f"/>
+</g>
+<g data-task="h10" data-ratio="0.911141"><title>h10 · 0.911×</title>
+<line x1="400.00" y1="94.00" x2="400.00" y2="100.66" stroke="#60606a" stroke-width="1.5"/>
+<circle cx="400.00" cy="100.66" r="4.6" fill="#4d7c0f"/>
+</g>
+<g data-task="h11" data-ratio="0.614399"><title>h11 · 0.614×</title>
+<line x1="417.00" y1="94.00" x2="417.00" y2="122.92" stroke="#60606a" stroke-width="1.5"/>
+<circle cx="417.00" cy="122.92" r="4.6" fill="#4d7c0f"/>
+</g>
+<g data-task="h12" data-ratio="0.701432"><title>h12 · 0.701×</title>
+<line x1="434.00" y1="94.00" x2="434.00" y2="116.39" stroke="#60606a" stroke-width="1.5"/>
+<circle cx="434.00" cy="116.39" r="4.6" fill="#4d7c0f"/>
+</g>
+<g data-task="h13" data-ratio="0.540830"><title>h13 · 0.541×</title>
+<line x1="451.00" y1="94.00" x2="451.00" y2="128.44" stroke="#60606a" stroke-width="1.5"/>
+<circle cx="451.00" cy="128.44" r="4.6" fill="#4d7c0f"/>
+</g>
+<g data-task="h14" data-ratio="0.587286"><title>h14 · 0.587×</title>
+<line x1="468.00" y1="94.00" x2="468.00" y2="124.95" stroke="#60606a" stroke-width="1.5"/>
+<circle cx="468.00" cy="124.95" r="4.6" fill="#4d7c0f"/>
+</g>
+<g data-task="h15" data-ratio="0.479111"><title>h15 · 0.479×</title>
+<line x1="485.00" y1="94.00" x2="485.00" y2="133.07" stroke="#60606a" stroke-width="1.5"/>
+<circle cx="485.00" cy="133.07" r="4.6" fill="#4d7c0f"/>
+</g>
+<g data-task="h16" data-ratio="0.540381"><title>h16 · 0.540×</title>
+<line x1="502.00" y1="94.00" x2="502.00" y2="128.47" stroke="#60606a" stroke-width="1.5"/>
+<circle cx="502.00" cy="128.47" r="4.6" fill="#4d7c0f"/>
+</g>
+</g>
+<text x="375.00" y="171" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="15" font-weight="400" letter-spacing="0" fill="#3f3f46">Cost per task  ·  dashed = no skill</text>
+<text x="26.00" y="222" text-anchor="start" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="700" letter-spacing="0" fill="#09090b">16/16</text>
+<text x="87.00" y="222" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" letter-spacing="0" fill="#60606a">resolved</text>
+<text x="229.00" y="222" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" letter-spacing="0" fill="#60606a">Calls per run</text>
+<text x="526.00" y="222" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="600" letter-spacing="0" fill="#09090b">31.8 → 14.9</text>
+</g>
+<g transform="translate(568 516)"><title>GPT-6.3 Astra High · −42% billed cost vs. no skill</title>
 <rect x=".5" y=".5" width="551" height="241" rx="10" fill="#faf9f5" stroke="#e4e4e7"/>
 <circle cx="34.00" cy="30.00" r="3" fill="#4d7c0f"/>
 <circle cx="29.40" cy="37.20" r="3" fill="#4d7c0f"/>
@@ -431,19 +517,5 @@
 <text x="87.00" y="222" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" letter-spacing="0" fill="#60606a">resolved</text>
 <text x="229.00" y="222" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" letter-spacing="0" fill="#60606a">Calls per run</text>
 <text x="526.00" y="222" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="600" letter-spacing="0" fill="#09090b">20.6 → 16.5</text>
-</g>
-<g transform="translate(568 516)"><title>Request a benchmark</title>
-<rect x=".5" y=".5" width="551" height="241" rx="10" fill="#faf9f5" stroke="#e4e4e7" stroke-dasharray="5 5"/>
-<circle cx="34.00" cy="30.00" r="3" fill="#4d7c0f"/>
-<circle cx="29.40" cy="37.20" r="3" fill="#4d7c0f"/>
-<circle cx="38.60" cy="37.20" r="3" fill="#4d7c0f"/>
-<line x1="26.00" y1="61.00" x2="526.00" y2="61.00" stroke="#e4e4e7" stroke-width="1"/>
-<line x1="26.00" y1="188.00" x2="526.00" y2="188.00" stroke="#e4e4e7" stroke-width="1"/>
-<text x="54.00" y="41" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="-0.55" fill="#09090b">Request a benchmark</text>
-<text x="526.00" y="40" text-anchor="end" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" letter-spacing="0" fill="#60606a">GitHub Issues</text>
-<text x="26.00" y="117" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="31" font-weight="700" letter-spacing="-1" fill="#09090b">Which model next?</text>
-<text x="26.00" y="153" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#3f3f46">Suggest a model and the tool you use to run it.</text>
-<text x="26.00" y="222" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" letter-spacing="0" fill="#60606a">SWE-Bench Pro</text>
-<text x="526.00" y="222" text-anchor="end" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" letter-spacing="0" fill="#4d7c0f">Open an issue ↗</text>
 </g>
 </svg>

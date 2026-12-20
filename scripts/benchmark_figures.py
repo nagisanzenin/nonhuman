@@ -76,7 +76,7 @@ def card(fig, spec, groups):
     fig.text(54, 41, name, 21, weight=700, spacing=-0.55)
     fig.text(526, 40, subtitle.split(" · ")[0], 16, "muted", align="end")
     fig.text(22, 134, change(data), 54, "brand", 700, mono=True, spacing=-2.4)
-    fig.text(26, 164, "Billed cost vs. no skill", 16, "t2")
+    fig.text(26, 164, "Est. cost vs. no skill" if slug == "helium" else "Billed cost vs. no skill", 16, "t2")
     tasks = data["valid"]
     # Preserve task order and direction. A cost overrun appears ABOVE the line.
     left, step = 247, 255 / (len(tasks) - 1)
@@ -124,18 +124,21 @@ def cards(theme, specs, groups):
         if spec:
             slug, name, _, data, _ = spec
             card(fig, spec, groups)
-            title = f"{name} · {change(data)} billed cost vs. no skill"
+            kind = "estimated" if slug == "helium" else "billed"
+            title = f"{name} · {change(data)} {kind} cost vs. no skill"
             desc = "One dot per task in ID order. Below the dashed line means cheaper. Calls show no skill then nonhuman."
         else:
             slug, title, desc = "request", "Request a benchmark", "Suggest a model and harness on GitHub."
             request_card(fig)
         assets["card-" + slug] = fig.svg(CARD_W, CARD_H, title, desc)
+        if spec is None and len(specs) % 2 == 0:
+            continue
         combined.add(
             f'<g transform="translate({(i % 2) * (CARD_W + GAP)} {(i // 2) * (CARD_H + GAP)})"><title>{escape(title)}</title>'
         )
         combined.elements.extend(fig.elements)
         combined.add("</g>")
-    rows = ceil((len(specs) + 1) / 2)
+    rows = ceil(len(specs) / 2)
     assets["hero"] = combined.svg(
         2 * CARD_W + GAP,
         rows * (CARD_H + GAP) - GAP,
@@ -161,7 +164,7 @@ def header(fig, no, title, subtitle):
 def summary(theme, specs, tasks):
     fig = Figure(theme)
     n = len(tasks)
-    title = "Billed cost by model"
+    title = "Token cost by model"
     header(
         fig,
         1,
@@ -230,7 +233,7 @@ def summary(theme, specs, tasks):
 
 def by_task(theme, specs, tasks, groups):
     fig = Figure(theme)
-    title = "Billed cost by task"
+    title = "Token cost by task"
     lower = sum(row[3]["cheaper"]["nonhuman"] for row in specs)
     header(fig, 2, title, f"nonhuman reduced cost in {lower} of {len(tasks) * len(specs)} model–task pairs.")
     positions = {}

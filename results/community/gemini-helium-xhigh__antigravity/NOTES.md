@@ -1,5 +1,7 @@
 # Gemini Helium XHigh on SWE-Bench Pro
 
+<img src="../../../assets/card-helium-dark.svg" width="552" alt="Gemini Helium XHigh at 35% lower estimated cost with 16 of 16 tasks resolved">
+
 [@dongocanh0501](https://github.com/dongocanh0501) contributed [PR #4](https://github.com/nagisanzenin/nonhuman/pull/4). The benchmark used Antigravity CLI 1.6.1 and one run per condition on each of 16 Python tasks across Ansible, Open Library and qutebrowser.
 
 | Condition | Estimated cost relative to baseline | Model calls | Resolved |

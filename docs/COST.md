@@ -20,8 +20,8 @@ Here $o_k$ is visible output and $h_k$ is thinking output. The second equation m
 
 The first figure shows how spending without a skill breaks down. The correlation between calls and cost is descriptive. Harder tasks can require both more calls and more output.
 
-<img alt="Empirical cost mechanics across 240 held-out SWE-Bench Pro runs: visible output is only 11% to 26% of the bill across all five models, and corr(calls, cost) ranges from 0.62 to 0.91" src="../assets/math-summary-dark.svg">
+<img alt="Empirical cost mechanics across 288 held-out SWE-Bench Pro runs: visible output is only 11% to 26% of the bill across all six models, and corr(calls, cost) ranges from 0.58 to 0.91" src="../assets/math-summary-dark.svg">
 
 The next figure compares the three conditions within each model. A shorter bar means a cheaper average run. The baseline for each model is its own mean cost without a skill.
 
-<img alt="Per-run cost decomposition (prefix, context growth, visible output, thinking) for No skill, Ponytail, and nonhuman on Claude Opus 5.5, Gemini 4 Neon XHigh, Gemini 4 Hydrogen XHigh, DeepSeek V4.1 Flash-1214, and GPT-6.3 Astra High" src="../assets/cost-anatomy-dark.svg">
+<img alt="Per-run cost decomposition (prefix, context growth, visible output, thinking) for No skill, Ponytail, and nonhuman on Claude Opus 5.5, Gemini 4 Neon XHigh, Gemini 4 Hydrogen XHigh, DeepSeek V4.1 Flash-1214, Gemini Helium XHigh, and GPT-6.3 Astra High" src="../assets/cost-anatomy-dark.svg">

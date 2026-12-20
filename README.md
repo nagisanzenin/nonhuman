@@ -4,9 +4,9 @@
 
 **nonhuman helps coding agents use fewer tokens.** The skill tells agents to batch tool calls, read only relevant code and keep replies short while preserving tests and safety checks.
 
-Across five models, nonhuman reduced token costs by **18–42%** on 16 Python tasks from SWE-Bench Pro. Three models solved the same number of tasks as before. Two solved one more each.
+Across six models, nonhuman reduced estimated token costs by **18–42%** on 16 Python tasks from SWE-Bench Pro. Three models solved the same number of tasks as before. Three solved one more each.
 
-[Terminal replay](#the-largest-relative-cost-drop-in-80-matched-pairs) · [Install](#install) · [Philosophy](#philosophy) · [Math](#math) · [Cost mechanics](#cost-mechanics) · [Benchmarks](#benchmarks) · [Verify the results](#verify-the-results)
+[Terminal replay](#terminal-replay) · [Install](#install) · [Philosophy](#philosophy) · [Math](#math) · [Cost mechanics](#cost-mechanics) · [Benchmarks](#benchmarks) · [Verify the results](#verify-the-results)
 
 <p align="center">
   <a href="results/real/README.md"><img alt="Claude Opus 5.5 · 18% lower cost, 16 of 16 resolved" src="assets/card-opus-dark.svg" width="48.8%"></a>
@@ -15,17 +15,17 @@ Across five models, nonhuman reduced token costs by **18–42%** on 16 Python ta
   <a href="results/real_gemini_hydrogen/RESULT.md"><img alt="Gemini 4 Hydrogen XHigh · 29% lower cost, 16 of 16 resolved" src="assets/card-hydrogen-dark.svg" width="48.8%"></a>
   <a href="results/real_deepseek_1214/RESULT.md"><img alt="DeepSeek V4.1 Flash-1214 · 30% lower cost, 13 of 16 resolved" src="assets/card-deepseek-dark.svg" width="48.8%"></a>
   <br>
+  <a href="results/community/gemini-helium-xhigh__antigravity/NOTES.md"><img alt="Gemini Helium XHigh · community estimate of 35% lower cost, 16 of 16 resolved" src="assets/card-helium-dark.svg" width="48.8%"></a>
   <a href="results/real_gpt_astra/RESULT.md"><img alt="GPT-6.3 Astra High · 42% lower cost, 15 of 16 resolved" src="assets/card-astra-dark.svg" width="48.8%"></a>
-  <a href="https://github.com/nagisanzenin/nonhuman/issues/new?template=request_benchmark.yml"><img alt="Request a model to benchmark — open a GitHub Issue" src="assets/card-request-dark.svg" width="48.8%"></a>
 </p>
 
-Each dot is one task. Dots below the dashed line cost less with nonhuman. The percentage compares totals across all 16 tasks.
+Each dot is one task. Dots below the dashed line cost less with nonhuman. The percentage compares totals across all 16 tasks. [Helium](results/community/gemini-helium-xhigh__antigravity/NOTES.md) uses prices estimated by the contributor.
 
-<a id="the-largest-relative-cost-drop-in-80-matched-pairs"></a>
+<a id="terminal-replay"></a>
 
 ## Open Library h09 · Both runs passed 8/8 grading tests
 
-Estimated API cost fell **73.6%**, the largest percentage drop in 80 matched pairs. Across all 16 GPT-6.3 Astra High tasks, it fell **42%**.
+Estimated API cost fell **73.6%**, the largest percentage drop in 96 matched pairs. Across all 16 GPT-6.3 Astra High tasks, it fell **42%**.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/h09-still-dark.svg">
@@ -118,21 +118,21 @@ The figures group input costs by origin. **Prefix** covers the starting instruct
 
 Without a skill, visible output accounted for only **11–26%** of the bill. On Gemini Neon, for example, reasoning accounted for 47% and growing context for another 38%.
 
-<img src="assets/math-summary-dark.svg" alt="Baseline cost shares across five models. Calls and cost were positively correlated across 48 runs per model, with Pearson r from 0.62 to 0.91." width="100%">
+<img src="assets/math-summary-dark.svg" alt="Baseline cost shares across six models. Calls and cost were positively correlated across 48 runs per model, with Pearson r from 0.58 to 0.91." width="100%">
 
 **What changed with nonhuman?** On Neon, average calls fell from 28.2 to 20.6. The cost of growing context fell by 33%, while visible output cost fell by 13%. The overall reduction was 23%. Harder tasks can require more calls and more reasoning, so the correlations above do not isolate the effect of removing one call.
 
-<img src="assets/cost-anatomy-dark.svg" alt="Mean cost per run by component for no skill, Ponytail and nonhuman. All five models used fewer calls and spent less on context growth with nonhuman than without a skill." width="100%">
+<img src="assets/cost-anatomy-dark.svg" alt="Mean cost per run by component for no skill, Ponytail and nonhuman. All six models used fewer calls and spent less on context growth with nonhuman than without a skill." width="100%">
 
 ## Benchmarks
 
-We ran each model on the same **16 held-out Python tasks** from the SWE-Bench Pro hard split. We tested each task once without a skill, once with [Ponytail](bench/arms/ponytail.SKILL.md) (another coding skill) and once with nonhuman v1.2. That gives 240 runs across five models.
+All six evaluations used the same **16 held-out Python tasks** from the SWE-Bench Pro hard split. Each task ran once without a skill, once with [Ponytail](bench/arms/ponytail.SKILL.md) (another coding skill) and once with nonhuman v1.2. That gives 288 runs across six models.
 
-<img src="assets/benchmarks-summary-dark.svg" alt="Cost change and tasks resolved with nonhuman versus no skill. Opus −18%, Neon −23% and Hydrogen −29% each resolved 16 of 16 in both conditions. DeepSeek −30% went from 12 to 13. Astra −42% went from 14 to 15." width="100%">
+<img src="assets/benchmarks-summary-dark.svg" alt="Cost change and tasks resolved with nonhuman versus no skill. Opus −18%, Neon −23% and Hydrogen −29% each resolved 16 of 16 in both conditions. DeepSeek −30% went from 12 to 13. Helium −35% went from 15 to 16. Astra −42% went from 14 to 15." width="100%">
 
-**Reading the chart.** At 0.82×, Opus spent 18% less than it did without a skill. Cost includes unsuccessful runs and uses each model’s token prices. A resolved task passed the evaluator’s required tests. The 95% intervals show how the cost ratio varies when resampling tasks.
+**Reading the chart.** At 0.82×, Opus spent 18% less than it did without a skill. Cost includes unsuccessful runs and uses the pricing weights documented for each model. A resolved task passed the evaluator’s required tests. The 95% intervals show how the cost ratio varies when resampling tasks.
 
-With nonhuman, **76 of 80** model–task pairs cost less than the baseline. The largest increase was on qutebrowser task h14, where Astra cost 26% more.
+With nonhuman, **92 of 96** model–task pairs cost less than the baseline. The largest increase was on qutebrowser task h14, where Astra cost 26% more.
 
 <img src="assets/cost-per-task-dark.svg" alt="Cost by task. nonhuman exceeded the baseline on Opus h06, DeepSeek h04 and h07, and Astra h14." width="100%">
 
@@ -140,7 +140,7 @@ With nonhuman, **76 of 80** model–task pairs cost less than the baseline. The 
 
 **Limits.** These tasks come from just three repositories (Ansible, Open Library and qutebrowser). One run per condition cannot measure run-to-run variation or establish that small differences in solve rate will persist. Only the [Opus evaluation](results/real/PREREG.md) was pre-registered.
 
-**Community benchmark.** On [Gemini Helium XHigh](results/community/gemini-helium-xhigh__antigravity/NOTES.md), nonhuman solved 16/16 tasks versus 15/16 without a skill. Across those tasks, model calls fell from 508 to 239 and estimated cost fell **35.2%** using contributor-supplied prices. [Community leaderboard](results/community/README.md)
+**Community benchmark.** [@dongocanh0501](https://github.com/nagisanzenin/nonhuman/pull/4) contributed the [Helium results](results/community/gemini-helium-xhigh__antigravity/NOTES.md). Model calls fell from 508 to 239, and estimated cost fell **35.2%**. The only difference in solved tasks was h01, where the baseline passed 46 of 48 required tests and nonhuman passed all 48. [Community leaderboard](results/community/README.md)
 
 ## Verify the results
 
@@ -150,7 +150,7 @@ From the repository root, recompute the Opus results from the published token co
 python3 scripts/verify.py --tasks
 ```
 
-[Check all five models](docs/BENCHMARKS.md) · [Run the benchmark](bench/real/README.md) · [Contribute results](CONTRIBUTING.md) · [Request a model](https://github.com/nagisanzenin/nonhuman/issues/new?template=request_benchmark.yml)
+[Check all six models](docs/BENCHMARKS.md) · [Run the benchmark](bench/real/README.md) · [Contribute results](CONTRIBUTING.md) · [Request a model](https://github.com/nagisanzenin/nonhuman/issues/new?template=request_benchmark.yml)
 
 [MITNC-1.0](LICENSE) · [Design guidelines](docs/BRAND.md)
 

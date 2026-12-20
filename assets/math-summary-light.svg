@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="459" viewBox="0 0 1120 459" role="img" aria-label="Cost mechanics">
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="514" viewBox="0 0 1120 514" role="img" aria-label="Cost mechanics">
 <title>Cost mechanics</title>
 <desc>¹ Fitted change in cost per additional call, as a share of mean cost. Pearson r measures the correlation between calls and cost.</desc>
-<rect width="1120" height="459" fill="#ffffff"/>
+<rect width="1120" height="514" fill="#ffffff"/>
 <circle cx="42.00" cy="33.00" r="3" fill="#4d7c0f"/>
 <circle cx="37.40" cy="40.20" r="3" fill="#4d7c0f"/>
 <circle cx="46.60" cy="40.20" r="3" fill="#4d7c0f"/>
@@ -52,13 +52,21 @@
 <text x="950.00" y="323" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#3f3f46">+4.9%</text>
 <text x="1084.00" y="323" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="600" letter-spacing="0" fill="#09090b">0.91</text>
 <line x1="36.00" y1="344.00" x2="1084.00" y2="344.00" stroke="#e4e4e7" stroke-width="1"/>
-<text x="36.00" y="378" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="18" font-weight="600" letter-spacing="-0.4" fill="#09090b">GPT-6.3 Astra High</text>
-<text x="367.00" y="378" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#09090b">11.9%</text>
-<text x="532.00" y="378" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#09090b">53.7%</text>
-<text x="682.00" y="378" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#09090b">25.9%</text>
-<text x="811.00" y="378" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#09090b">8.4%</text>
-<text x="950.00" y="378" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#3f3f46">+5.3%</text>
-<text x="1084.00" y="378" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="600" letter-spacing="0" fill="#09090b">0.76</text>
+<text x="36.00" y="378" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="18" font-weight="600" letter-spacing="-0.4" fill="#09090b">Gemini Helium XHigh</text>
+<text x="367.00" y="378" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#09090b">7.8%</text>
+<text x="532.00" y="378" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#09090b">39.5%</text>
+<text x="682.00" y="378" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#09090b">14.7%</text>
+<text x="811.00" y="378" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#09090b">38.0%</text>
+<text x="950.00" y="378" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#3f3f46">+2.7%</text>
+<text x="1084.00" y="378" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="600" letter-spacing="0" fill="#09090b">0.58</text>
 <line x1="36.00" y1="399.00" x2="1084.00" y2="399.00" stroke="#e4e4e7" stroke-width="1"/>
-<text x="36.00" y="433" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" letter-spacing="0" fill="#60606a">¹ Fitted change in cost per additional call, as a share of mean cost. Pearson r measures the correlation between calls and cost.</text>
+<text x="36.00" y="433" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="18" font-weight="600" letter-spacing="-0.4" fill="#09090b">GPT-6.3 Astra High</text>
+<text x="367.00" y="433" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#09090b">11.9%</text>
+<text x="532.00" y="433" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#09090b">53.7%</text>
+<text x="682.00" y="433" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#09090b">25.9%</text>
+<text x="811.00" y="433" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#09090b">8.4%</text>
+<text x="950.00" y="433" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#3f3f46">+5.3%</text>
+<text x="1084.00" y="433" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="600" letter-spacing="0" fill="#09090b">0.76</text>
+<line x1="36.00" y1="454.00" x2="1084.00" y2="454.00" stroke="#e4e4e7" stroke-width="1"/>
+<text x="36.00" y="488" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" letter-spacing="0" fill="#60606a">¹ Fitted change in cost per additional call, as a share of mean cost. Pearson r measures the correlation between calls and cost.</text>
 </svg>

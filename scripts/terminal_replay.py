@@ -118,7 +118,7 @@ def load():
               for k, v in d['per_task'].items()]
     ratio = runs['nonhuman'][1] / runs['baseline'][1]
     best, model, task = min(ratios)
-    assert len(ratios) == 80 and (model, task) == ('astra', 'h09') and abs(best-ratio)<1e-8
+    assert len(ratios) == 96 and (model, task) == ('astra', 'h09') and abs(best-ratio)<1e-8
     assert round((1-ratio)*100, 1) == 73.6
     return runs, (1-ratio)*100
 

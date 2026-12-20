@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="934" viewBox="0 0 1120 934" role="img" aria-label="Cost per run">
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1083" viewBox="0 0 1120 1083" role="img" aria-label="Cost per run">
 <title>Cost per run</title>
 <desc>¹ Mean cost in fresh input token equivalents. Each model has its own prices. Compare rows within a model.</desc>
-<rect width="1120" height="934" fill="#ffffff"/>
+<rect width="1120" height="1083" fill="#ffffff"/>
 <circle cx="42.00" cy="33.00" r="3" fill="#4d7c0f"/>
 <circle cx="37.40" cy="40.20" r="3" fill="#4d7c0f"/>
 <circle cx="46.60" cy="40.20" r="3" fill="#4d7c0f"/>
@@ -124,31 +124,57 @@
 <text x="972.00" y="698" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#4d7c0f">206.2k</text>
 <text x="1084.00" y="698" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#4d7c0f">−30%</text>
 <line x1="36.00" y1="723.00" x2="1084.00" y2="723.00" stroke="#e4e4e7" stroke-width="1"/>
-<text x="36.00" y="752" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="19" font-weight="600" letter-spacing="-0.4" fill="#09090b">GPT-6.3 Astra High</text>
+<text x="36.00" y="752" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="19" font-weight="600" letter-spacing="-0.4" fill="#09090b">Gemini Helium XHigh</text>
 <text x="36.00" y="781" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" letter-spacing="0" fill="#3f3f46">No skill</text>
-<rect x="145.00" y="767" width="74.64" height="16" rx="1.5" fill="#2563eb"/>
-<rect x="221.14" y="767" width="341.40" height="16" rx="1.5" fill="#ea580c"/>
-<rect x="564.04" y="767" width="163.66" height="16" rx="1.5" fill="#059669"/>
-<rect x="729.20" y="767" width="52.30" height="16" rx="1.5" fill="#d97706"/>
-<text x="864.00" y="781" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#3f3f46">20.6</text>
-<text x="972.00" y="781" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#3f3f46">122.6k</text>
+<rect x="145.00" y="767" width="47.98" height="16" rx="1.5" fill="#2563eb"/>
+<rect x="194.48" y="767" width="250.72" height="16" rx="1.5" fill="#ea580c"/>
+<rect x="446.70" y="767" width="92.39" height="16" rx="1.5" fill="#059669"/>
+<rect x="540.59" y="767" width="240.91" height="16" rx="1.5" fill="#d97706"/>
+<text x="864.00" y="781" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#3f3f46">31.8</text>
+<text x="972.00" y="781" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#3f3f46">577.1k</text>
 <text x="1084.00" y="781" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#3f3f46">—</text>
 <text x="36.00" y="814" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" letter-spacing="0" fill="#3f3f46">Ponytail</text>
-<rect x="145.00" y="800" width="72.37" height="16" rx="1.5" fill="#2563eb"/>
-<rect x="218.87" y="800" width="332.16" height="16" rx="1.5" fill="#ea580c"/>
-<rect x="552.54" y="800" width="152.08" height="16" rx="1.5" fill="#059669"/>
-<rect x="706.11" y="800" width="55.94" height="16" rx="1.5" fill="#d97706"/>
-<text x="864.00" y="814" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#3f3f46">19.2</text>
-<text x="972.00" y="814" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#3f3f46">118.8k</text>
-<text x="1084.00" y="814" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#3f3f46">−3%</text>
+<rect x="145.00" y="800" width="45.36" height="16" rx="1.5" fill="#2563eb"/>
+<rect x="191.86" y="800" width="190.50" height="16" rx="1.5" fill="#ea580c"/>
+<rect x="383.86" y="800" width="64.16" height="16" rx="1.5" fill="#059669"/>
+<rect x="449.52" y="800" width="183.54" height="16" rx="1.5" fill="#d97706"/>
+<text x="864.00" y="814" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#3f3f46">27.1</text>
+<text x="972.00" y="814" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#3f3f46">442.9k</text>
+<text x="1084.00" y="814" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#3f3f46">−23%</text>
 <text x="36.00" y="847" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="0" fill="#4d7c0f">nonhuman</text>
-<rect x="145.00" y="833" width="63.23" height="16" rx="1.5" fill="#2563eb"/>
-<rect x="209.73" y="833" width="148.93" height="16" rx="1.5" fill="#ea580c"/>
-<rect x="360.16" y="833" width="116.68" height="16" rx="1.5" fill="#059669"/>
-<rect x="478.34" y="833" width="35.25" height="16" rx="1.5" fill="#d97706"/>
-<text x="864.00" y="847" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#4d7c0f">16.5</text>
-<text x="972.00" y="847" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#4d7c0f">71.1k</text>
-<text x="1084.00" y="847" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#4d7c0f">−42%</text>
+<rect x="145.00" y="833" width="34.32" height="16" rx="1.5" fill="#2563eb"/>
+<rect x="180.82" y="833" width="136.33" height="16" rx="1.5" fill="#ea580c"/>
+<rect x="318.65" y="833" width="60.62" height="16" rx="1.5" fill="#059669"/>
+<rect x="380.78" y="833" width="176.08" height="16" rx="1.5" fill="#d97706"/>
+<text x="864.00" y="847" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#4d7c0f">14.9</text>
+<text x="972.00" y="847" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#4d7c0f">373.9k</text>
+<text x="1084.00" y="847" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#4d7c0f">−35%</text>
 <line x1="36.00" y1="872.00" x2="1084.00" y2="872.00" stroke="#e4e4e7" stroke-width="1"/>
-<text x="36.00" y="907" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" letter-spacing="0" fill="#60606a">¹ Mean cost in fresh input token equivalents. Each model has its own prices. Compare rows within a model.</text>
+<text x="36.00" y="901" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="19" font-weight="600" letter-spacing="-0.4" fill="#09090b">GPT-6.3 Astra High</text>
+<text x="36.00" y="930" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" letter-spacing="0" fill="#3f3f46">No skill</text>
+<rect x="145.00" y="916" width="74.64" height="16" rx="1.5" fill="#2563eb"/>
+<rect x="221.14" y="916" width="341.40" height="16" rx="1.5" fill="#ea580c"/>
+<rect x="564.04" y="916" width="163.66" height="16" rx="1.5" fill="#059669"/>
+<rect x="729.20" y="916" width="52.30" height="16" rx="1.5" fill="#d97706"/>
+<text x="864.00" y="930" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#3f3f46">20.6</text>
+<text x="972.00" y="930" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#3f3f46">122.6k</text>
+<text x="1084.00" y="930" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#3f3f46">—</text>
+<text x="36.00" y="963" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" letter-spacing="0" fill="#3f3f46">Ponytail</text>
+<rect x="145.00" y="949" width="72.37" height="16" rx="1.5" fill="#2563eb"/>
+<rect x="218.87" y="949" width="332.16" height="16" rx="1.5" fill="#ea580c"/>
+<rect x="552.54" y="949" width="152.08" height="16" rx="1.5" fill="#059669"/>
+<rect x="706.11" y="949" width="55.94" height="16" rx="1.5" fill="#d97706"/>
+<text x="864.00" y="963" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#3f3f46">19.2</text>
+<text x="972.00" y="963" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#3f3f46">118.8k</text>
+<text x="1084.00" y="963" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#3f3f46">−3%</text>
+<text x="36.00" y="996" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="0" fill="#4d7c0f">nonhuman</text>
+<rect x="145.00" y="982" width="63.23" height="16" rx="1.5" fill="#2563eb"/>
+<rect x="209.73" y="982" width="148.93" height="16" rx="1.5" fill="#ea580c"/>
+<rect x="360.16" y="982" width="116.68" height="16" rx="1.5" fill="#059669"/>
+<rect x="478.34" y="982" width="35.25" height="16" rx="1.5" fill="#d97706"/>
+<text x="864.00" y="996" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#4d7c0f">16.5</text>
+<text x="972.00" y="996" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#4d7c0f">71.1k</text>
+<text x="1084.00" y="996" text-anchor="end" font-family="Menlo,Consolas,monospace" font-size="17" font-weight="500" letter-spacing="0" fill="#4d7c0f">−42%</text>
+<line x1="36.00" y1="1021.00" x2="1084.00" y2="1021.00" stroke="#e4e4e7" stroke-width="1"/>
+<text x="36.00" y="1056" text-anchor="start" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="16" font-weight="400" letter-spacing="0" fill="#60606a">¹ Mean cost in fresh input token equivalents. Each model has its own prices. Compare rows within a model.</text>
 </svg>
