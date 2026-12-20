@@ -140,6 +140,8 @@ With nonhuman, **76 of 80** model–task pairs cost less than the baseline. The 
 
 **Limits.** These tasks come from just three repositories (Ansible, Open Library and qutebrowser). One run per condition cannot measure run-to-run variation or establish that small differences in solve rate will persist. Only the [Opus evaluation](results/real/PREREG.md) was pre-registered.
 
+**Community benchmark.** On [Gemini Helium XHigh](results/community/gemini-helium-xhigh__antigravity/NOTES.md), nonhuman solved 16/16 tasks versus 15/16 without a skill. Across those tasks, model calls fell from 508 to 239 and estimated cost fell **35.2%** using contributor-supplied prices. [Community leaderboard](results/community/README.md)
+
 ## Verify the results
 
 From the repository root, recompute the Opus results from the published token counts and grades using Python’s standard library.

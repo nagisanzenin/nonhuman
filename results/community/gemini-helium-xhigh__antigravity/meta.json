@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "track": "swe-bench-pro",
+  "model": "gemini-helium-xhigh",
+  "provider": "Google",
+  "harness": "Antigravity CLI",
+  "harness_version": "1.6.1",
+  "date": "2026-12-20",
+  "contributor": "@dongocanh0501",
+  "skill_version": "1.2.0",
+  "skill_sha256": "b9cc1de7af4a9443f839134748f564b4df16a676afb1640115b7b654f9b843da",
+  "pricing": {
+    "input_per_1m_usd": 1.5,
+    "cache_write_weight": 1.0,
+    "cache_read_weight": 0.05,
+    "output_weight": 5.0,
+    "source_url": "https://github.com/nagisanzenin/nonhuman/blob/1cb908780e365967b586eddcaea9c999ee3d76b6/results/real_gemini_helium/audit.json#L49-L55",
+    "status": "contributor_estimate"
+  },
+  "protocol": {
+    "network_disabled": true,
+    "git_refs_purged": true,
+    "subagents_disabled": false,
+    "replicates": 1,
+    "discarded_runs": []
+  },
+  "notes": "Community run from PR #4. Pricing is a contributor estimate. No subagent calls were reported. Whether subagents were explicitly disabled is unknown, so the flag is conservatively false. See NOTES.md."
+}
