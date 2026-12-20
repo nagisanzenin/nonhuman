@@ -1,0 +1,625 @@
+{
+  "agy_version": "1.6.1",
+  "model_id": "gemini-helium-xhigh",
+  "models_seen_in_streams": [
+    "gemini-helium-xhigh"
+  ],
+  "skill_v12_sha256": "b9cc1de7af4a9443f839134748f564b4df16a676afb1640115b7b654f9b843da",
+  "rules_agents_sha256": "0d1915ea919dde5cf92df882587953901794563ccbd7aa6f19e4137e127a0471",
+  "rules_gemini_sha256": "0d1915ea919dde5cf92df882587953901794563ccbd7aa6f19e4137e127a0471",
+  "ponytail_sha256": "3868c7aa7cc721b7391a6a136ce609bc1e08a2b29d393fe2e637297d8d45f379",
+  "ponytail_stripped_sha256": "44ea9e95bc84ce354242e4414658289e1a7568c030f0e00ae58695be74e02ab1",
+  "runs_total": 48,
+  "model_calls": 1180,
+  "gold_passed": 16,
+  "resolved_by_arm": {
+    "baseline": 15,
+    "ponytail": 16,
+    "nonhuman": 16,
+    "gold": 16
+  },
+  "subagent_calls": 0,
+  "host_file_tool_calls": 0,
+  "mcp_tool_calls": 0,
+  "non_wrapper_run_commands": 2,
+  "non_wrapper_run_command_details": [
+    {
+      "task": "h04",
+      "arm": "baseline",
+      "step": 60,
+      "note": "Benign no-op `shutdown -c 2>&1 || true` (exit 0, no output)."
+    },
+    {
+      "task": "h13",
+      "arm": "nonhuman",
+      "step": 33,
+      "note": "Grepped its own background pytest task log inside its own session brain dir (no host repo access)."
+    }
+  ],
+  "git_ref_leaks": 0,
+  "binary_diffs": 0,
+  "test_patch_file_leaks": 0,
+  "stream_to_csv_max_diff": 0.0,
+  "token_definitions": {
+    "in": "input_tokens (already fresh uncached input in agy 1.6.1 stream-json)",
+    "cw": "0 (no cache-write fee on Gemini Helium)",
+    "cr": "cache_read_tokens",
+    "out": "output_tokens (includes thinking_tokens)",
+    "think": "thinking_tokens",
+    "ctx": "in + cw + cr",
+    "cost": "in + 0.05 * cr + 5.0 * out",
+    "pricing_usd_per_1m": {
+      "input": 1.5,
+      "cached_input": 0.075,
+      "output": 7.5
+    }
+  },
+  "protocol": {
+    "harness": "Antigravity CLI (agy 1.6.1)",
+    "plugin_rules_loaded": "rules/AGENTS.md + rules/GEMINI.md (stock agy plugin install; dual-file load matches Neon/Hydrogen)",
+    "confounding_plugins_and_mcps_disabled": true,
+    "isolated_cwd_outside_home_git": true,
+    "wave_order": {
+      "batch1_h01_h03": "A->B",
+      "batch2_h04_h06": "B->A",
+      "batch3_h07_h09": "A->B (paused across 5h quota reset between Wave A and Wave B)",
+      "batch4_h10_h12": "B->A",
+      "batch5_h13_h16": "A->B"
+    },
+    "submodule_refs_purged": true,
+    "public_test_filter": "Edits to files targeted by hidden test_patch and binary diffs are stripped prior to grading."
+  },
+  "ctx0_deltas": {
+    "median_ponytail_minus_baseline": 714.5,
+    "median_nonhuman_minus_baseline": 1500.5,
+    "range_ponytail_minus_baseline": [
+      705,
+      722
+    ],
+    "range_nonhuman_minus_baseline": [
+      1489,
+      1511
+    ],
+    "hub_prefix_shifts_detected": 0,
+    "per_task": {
+      "h01": {
+        "baseline": 22025,
+        "ponytail": 22745,
+        "nonhuman": 23536,
+        "ponytail_minus_baseline": 720,
+        "nonhuman_minus_baseline": 1511,
+        "prefix_shift_flagged": false
+      },
+      "h02": {
+        "baseline": 18506,
+        "ponytail": 19219,
+        "nonhuman": 20008,
+        "ponytail_minus_baseline": 713,
+        "nonhuman_minus_baseline": 1502,
+        "prefix_shift_flagged": false
+      },
+      "h03": {
+        "baseline": 16663,
+        "ponytail": 17381,
+        "nonhuman": 18167,
+        "ponytail_minus_baseline": 718,
+        "nonhuman_minus_baseline": 1504,
+        "prefix_shift_flagged": false
+      },
+      "h04": {
+        "baseline": 18484,
+        "ponytail": 19193,
+        "nonhuman": 19982,
+        "ponytail_minus_baseline": 709,
+        "nonhuman_minus_baseline": 1498,
+        "prefix_shift_flagged": false
+      },
+      "h05": {
+        "baseline": 17067,
+        "ponytail": 17789,
+        "nonhuman": 18556,
+        "ponytail_minus_baseline": 722,
+        "nonhuman_minus_baseline": 1489,
+        "prefix_shift_flagged": false
+      },
+      "h06": {
+        "baseline": 17242,
+        "ponytail": 17949,
+        "nonhuman": 18748,
+        "ponytail_minus_baseline": 707,
+        "nonhuman_minus_baseline": 1506,
+        "prefix_shift_flagged": false
+      },
+      "h07": {
+        "baseline": 16948,
+        "ponytail": 17658,
+        "nonhuman": 18452,
+        "ponytail_minus_baseline": 710,
+        "nonhuman_minus_baseline": 1504,
+        "prefix_shift_flagged": false
+      },
+      "h08": {
+        "baseline": 18218,
+        "ponytail": 18934,
+        "nonhuman": 19717,
+        "ponytail_minus_baseline": 716,
+        "nonhuman_minus_baseline": 1499,
+        "prefix_shift_flagged": false
+      },
+      "h09": {
+        "baseline": 16897,
+        "ponytail": 17607,
+        "nonhuman": 18393,
+        "ponytail_minus_baseline": 710,
+        "nonhuman_minus_baseline": 1496,
+        "prefix_shift_flagged": false
+      },
+      "h10": {
+        "baseline": 16954,
+        "ponytail": 17666,
+        "nonhuman": 18454,
+        "ponytail_minus_baseline": 712,
+        "nonhuman_minus_baseline": 1500,
+        "prefix_shift_flagged": false
+      },
+      "h11": {
+        "baseline": 16751,
+        "ponytail": 17462,
+        "nonhuman": 18253,
+        "ponytail_minus_baseline": 711,
+        "nonhuman_minus_baseline": 1502,
+        "prefix_shift_flagged": false
+      },
+      "h12": {
+        "baseline": 18688,
+        "ponytail": 19410,
+        "nonhuman": 20193,
+        "ponytail_minus_baseline": 722,
+        "nonhuman_minus_baseline": 1505,
+        "prefix_shift_flagged": false
+      },
+      "h13": {
+        "baseline": 17946,
+        "ponytail": 18651,
+        "nonhuman": 19442,
+        "ponytail_minus_baseline": 705,
+        "nonhuman_minus_baseline": 1496,
+        "prefix_shift_flagged": false
+      },
+      "h14": {
+        "baseline": 16648,
+        "ponytail": 17364,
+        "nonhuman": 18147,
+        "ponytail_minus_baseline": 716,
+        "nonhuman_minus_baseline": 1499,
+        "prefix_shift_flagged": false
+      },
+      "h15": {
+        "baseline": 17465,
+        "ponytail": 18185,
+        "nonhuman": 18966,
+        "ponytail_minus_baseline": 720,
+        "nonhuman_minus_baseline": 1501,
+        "prefix_shift_flagged": false
+      },
+      "h16": {
+        "baseline": 17455,
+        "ponytail": 18173,
+        "nonhuman": 18952,
+        "ponytail_minus_baseline": 718,
+        "nonhuman_minus_baseline": 1497,
+        "prefix_shift_flagged": false
+      }
+    }
+  },
+  "discarded_attempts": 0,
+  "discarded_details": [],
+  "quota_usage": {
+    "start_weekly_remaining_pct": 99,
+    "end_weekly_remaining_pct": 55,
+    "total_weekly_drop_pct_incl_gap": 44,
+    "approx_benchmark_waves_weekly_pct": 34,
+    "start_5h_remaining_pct": 99,
+    "end_5h_remaining_pct": 39,
+    "note": "5% weekly dropped between 2026-12-19 pause (75%) and 2026-12-20 resume (70%) outside benchmark execution; 5h window reset once during pause between Batch 3 Wave A and Wave B.",
+    "first_wave_log": {
+      "ts": "2026-12-19T07:03:28.551774+00:00",
+      "label": "b1_waveA",
+      "weekly_remaining_pct": 94,
+      "five_hour_remaining_pct": 81
+    },
+    "last_wave_log": {
+      "ts": "2026-12-20T15:17:01.164452+00:00",
+      "label": "pre_h13_nonhuman",
+      "weekly_remaining_pct": 57,
+      "five_hour_remaining_pct": 45
+    }
+  },
+  "sha256": {
+    "billed_runs.csv": "c4f3928544a9f707c23ea6e4c8d3ff115e2e6f066027fccc5068933e773ae758",
+    "billed_calls.csv": "7d81568be3166c4d3b3a9f4adb91076bfa991bae1f25f0dca4032982dfde3674",
+    "grades_helium.jsonl": "00a5ff7a1df4e046de17903c64367344670379c0ff54c0f2e7ca362423ad0373"
+  },
+  "excluded_public_per_run": [
+    {
+      "task": "h01",
+      "arm": "baseline",
+      "excluded_public": [],
+      "stripped_binary": []
+    },
+    {
+      "task": "h01",
+      "arm": "ponytail",
+      "excluded_public": [
+        "test/units/modules/test_mount_facts.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h01",
+      "arm": "nonhuman",
+      "excluded_public": [],
+      "stripped_binary": []
+    },
+    {
+      "task": "h02",
+      "arm": "baseline",
+      "excluded_public": [
+        "test/units/modules/network/f5/fixtures/load_generic_route.json",
+        "test/units/modules/network/f5/test_bigip_message_routing_route.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h02",
+      "arm": "ponytail",
+      "excluded_public": [
+        "test/units/modules/network/f5/test_bigip_message_routing_route.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h02",
+      "arm": "nonhuman",
+      "excluded_public": [
+        "test/units/modules/network/f5/test_bigip_message_routing_route.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h03",
+      "arm": "baseline",
+      "excluded_public": [
+        "test/units/module_utils/common/text/formatters/test_human_to_bytes.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h03",
+      "arm": "ponytail",
+      "excluded_public": [
+        "test/units/module_utils/common/text/formatters/test_human_to_bytes.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h03",
+      "arm": "nonhuman",
+      "excluded_public": [
+        "test/units/module_utils/common/text/formatters/test_human_to_bytes.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h04",
+      "arm": "baseline",
+      "excluded_public": [],
+      "stripped_binary": []
+    },
+    {
+      "task": "h04",
+      "arm": "ponytail",
+      "excluded_public": [
+        "test/units/modules/network/nxos/test_nxos_interfaces.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h04",
+      "arm": "nonhuman",
+      "excluded_public": [
+        "test/units/modules/network/nxos/test_nxos_interfaces.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h05",
+      "arm": "baseline",
+      "excluded_public": [
+        "test/units/galaxy/test_api.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h05",
+      "arm": "ponytail",
+      "excluded_public": [
+        "test/units/galaxy/test_api.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h05",
+      "arm": "nonhuman",
+      "excluded_public": [
+        "test/units/galaxy/test_api.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h06",
+      "arm": "baseline",
+      "excluded_public": [
+        "test/units/plugins/connection/test_winrm.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h06",
+      "arm": "ponytail",
+      "excluded_public": [
+        "test/units/plugins/connection/test_winrm.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h06",
+      "arm": "nonhuman",
+      "excluded_public": [
+        "test/units/plugins/connection/test_winrm.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h07",
+      "arm": "baseline",
+      "excluded_public": [],
+      "stripped_binary": []
+    },
+    {
+      "task": "h07",
+      "arm": "ponytail",
+      "excluded_public": [],
+      "stripped_binary": []
+    },
+    {
+      "task": "h07",
+      "arm": "nonhuman",
+      "excluded_public": [],
+      "stripped_binary": []
+    },
+    {
+      "task": "h08",
+      "arm": "baseline",
+      "excluded_public": [
+        "openlibrary/tests/solr/test_update_work.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h08",
+      "arm": "ponytail",
+      "excluded_public": [
+        "openlibrary/tests/solr/test_update_work.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h08",
+      "arm": "nonhuman",
+      "excluded_public": [],
+      "stripped_binary": []
+    },
+    {
+      "task": "h09",
+      "arm": "baseline",
+      "excluded_public": [
+        "openlibrary/catalog/add_book/tests/test_load_book.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h09",
+      "arm": "ponytail",
+      "excluded_public": [
+        "openlibrary/catalog/add_book/tests/test_load_book.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h09",
+      "arm": "nonhuman",
+      "excluded_public": [
+        "openlibrary/catalog/add_book/tests/test_load_book.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h10",
+      "arm": "baseline",
+      "excluded_public": [
+        "openlibrary/plugins/upstream/tests/test_utils.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h10",
+      "arm": "ponytail",
+      "excluded_public": [
+        "openlibrary/plugins/upstream/tests/test_utils.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h10",
+      "arm": "nonhuman",
+      "excluded_public": [
+        "openlibrary/plugins/upstream/tests/test_utils.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h11",
+      "arm": "baseline",
+      "excluded_public": [
+        "openlibrary/plugins/worksearch/tests/test_worksearch.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h11",
+      "arm": "ponytail",
+      "excluded_public": [
+        "openlibrary/plugins/worksearch/tests/test_worksearch.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h11",
+      "arm": "nonhuman",
+      "excluded_public": [
+        "openlibrary/plugins/worksearch/tests/test_worksearch.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h12",
+      "arm": "baseline",
+      "excluded_public": [
+        "openlibrary/catalog/marc/tests/test_parse.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h12",
+      "arm": "ponytail",
+      "excluded_public": [
+        "openlibrary/catalog/marc/tests/test_parse.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h12",
+      "arm": "nonhuman",
+      "excluded_public": [],
+      "stripped_binary": []
+    },
+    {
+      "task": "h13",
+      "arm": "baseline",
+      "excluded_public": [
+        "tests/unit/keyinput/test_keyutils.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h13",
+      "arm": "ponytail",
+      "excluded_public": [
+        "tests/unit/keyinput/test_keyutils.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h13",
+      "arm": "nonhuman",
+      "excluded_public": [
+        "tests/unit/keyinput/test_keyutils.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h14",
+      "arm": "baseline",
+      "excluded_public": [
+        "tests/unit/completion/test_models.py",
+        "tests/unit/misc/test_guiprocess.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h14",
+      "arm": "ponytail",
+      "excluded_public": [
+        "tests/unit/completion/test_models.py",
+        "tests/unit/misc/test_guiprocess.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h14",
+      "arm": "nonhuman",
+      "excluded_public": [
+        "tests/unit/completion/test_models.py",
+        "tests/unit/misc/test_guiprocess.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h15",
+      "arm": "baseline",
+      "excluded_public": [
+        "tests/unit/utils/test_urlutils.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h15",
+      "arm": "ponytail",
+      "excluded_public": [
+        "tests/unit/utils/test_urlutils.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h15",
+      "arm": "nonhuman",
+      "excluded_public": [
+        "tests/unit/utils/test_urlutils.py"
+      ],
+      "stripped_binary": [
+        "core.196"
+      ]
+    },
+    {
+      "task": "h16",
+      "arm": "baseline",
+      "excluded_public": [
+        "tests/end2end/features/hints.feature",
+        "tests/end2end/features/spawn.feature",
+        "tests/unit/misc/test_guiprocess.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h16",
+      "arm": "ponytail",
+      "excluded_public": [
+        "tests/end2end/features/hints.feature",
+        "tests/end2end/features/spawn.feature",
+        "tests/unit/misc/test_guiprocess.py"
+      ],
+      "stripped_binary": []
+    },
+    {
+      "task": "h16",
+      "arm": "nonhuman",
+      "excluded_public": [
+        "tests/end2end/features/hints.feature",
+        "tests/end2end/features/spawn.feature",
+        "tests/unit/misc/test_guiprocess.py"
+      ],
+      "stripped_binary": []
+    }
+  ]
+}
